@@ -3,7 +3,7 @@ Welcome to the bounswe2017group5 wiki!
 # Meeting Notes 1
 
  **Date** : 02/10/2017 <br>
- **Location** : BM Entrance
+ **Location&Time** : BM Entrance @Bogazici University, 4 pm
 
  **Participants**:
 - Mahmut Karaca
@@ -29,8 +29,11 @@ with other collaborators.
 control of the GitHub repository until 10 am, 02/14/2017.
 - GitHub repository issues will be created whenever the assistants give us the
 control of the GitHub repository until 10 am, 02/14/2017.
-- Slack group will be created by Gönül until 10 pm, 02/10/2017. 
-- Mahmut will send links about Twitter API to group members until 12 pm 02/10/2017
+* Research:
+  * Subject: creating Slack group
+  * Due Date: 10 pm, 02/10/2017
+  * Assigned to: Gönül
+* Mahmut will send links about Twitter API to group members until 12 pm 02/10/2017
 
 
 
