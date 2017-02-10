@@ -20,8 +20,8 @@ Welcome to the bounswe2017group5 wiki!
   * Gathered our GitHub usernames. 
   * Meeting notes will be taken in turns. 
   * Weekly meetings will be taken at 5 pm every Thursday if everyone agrees.
-  * We decided to create a Slack group to control our documents and work better.
-  * We have created a folder on Google Drive to work on some documents simultaneously with other collaborators.
+* We decided to create a Slack group to control our documents and work better.
+* We have created a folder on Google Drive to work on some documents simultaneously with other collaborators.
 
 
 **Action Items**:
