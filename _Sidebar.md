@@ -1,5 +1,14 @@
 ### Group Members
-___
+1. Gonul AYCI
+2. Irem ULUTAS
+3. Mahmut KARACA
+4. Egemen KAPLAN
+5. Yasar Fatih Enes YALCIN
+6. Berkay OZERBAY
+7. Ilkay Ramazan PALA
+8. Murat KARAMAN
+9. Mucahit Mehmet CELIK
+10. Cihangir RAMIZOGLU 
 
 ### Meetings
 ___
