@@ -15,25 +15,28 @@ Welcome to the bounswe2017group5 wiki!
 - Murat Karaman
 
 **Meeting Outline**
-- Groupwise decisions
-We have chosen a communicator (Gönül Aycı). And gathered our GitHub usernames. 
-Meeting notes will be taken in turns. Weekly meetings will be taken at 5 pm
-every Thursday if everyone agrees.
-- We decided to create a Slack group to control our documents and work better.
-- We have created a folder on Google Drive to work on some documents simultaneously
-with other collaborators.
+* Groupwise decisions
+  * We have chosen a communicator (Gönül Aycı). 
+  * Gathered our GitHub usernames. 
+  * Meeting notes will be taken in turns. 
+  * Weekly meetings will be taken at 5 pm every Thursday if everyone agrees.
+  * We decided to create a Slack group to control our documents and work better.
+  * We have created a folder on Google Drive to work on some documents simultaneously with other collaborators.
 
 
 **Action Items**
-- Personal GitHub pages will be created, whenever the assistants give us the
+* Personal GitHub pages will be created, whenever the assistants give us the
 control of the GitHub repository until 10 am, 02/14/2017.
-- GitHub repository issues will be created whenever the assistants give us the
+* GitHub repository issues will be created whenever the assistants give us the
 control of the GitHub repository until 10 am, 02/14/2017.
 * Research:
   * Subject: creating Slack group
   * Due Date: 10 pm, 02/10/2017
   * Assigned to: Gönül
-* Mahmut will send links about Twitter API to group members until 12 pm 02/10/2017
+* Research:
+  * Subject: send links about Twitter API to group members
+  * Due Date: 12 am, 02/10/2017
+  * Assigned to: Mahmut
 
 
 
