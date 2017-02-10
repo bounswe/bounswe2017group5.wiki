@@ -1,4 +1,3 @@
-# Meeting Notes-1
 
  **Date** : 02/10/2017 <br>
  **Location&Time** : BM Entrance [@Bogazici University](http://www.boun.edu.tr/en_US), 4 pm
