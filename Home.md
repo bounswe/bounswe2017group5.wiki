@@ -1,6 +1,6 @@
 Welcome to the bounswe2017group5 wiki!
 
-# Meeting Notes 1
+# Meeting Notes-1
 
  **Date** : 02/10/2017 <br>
  **Location&Time** : BM Entrance @Bogazici University, 4 pm
@@ -14,7 +14,7 @@ Welcome to the bounswe2017group5 wiki!
 - İlkay Ramazan Pala
 - Murat Karaman
 
-**Meeting Outline**
+**Meeting Outline**:
 * Groupwise decisions
   * We have chosen a communicator (Gönül Aycı). 
   * Gathered our GitHub usernames. 
@@ -24,7 +24,7 @@ Welcome to the bounswe2017group5 wiki!
   * We have created a folder on Google Drive to work on some documents simultaneously with other collaborators.
 
 
-**Action Items**
+**Action Items**:
 * Personal GitHub pages will be created, whenever the assistants give us the
 control of the GitHub repository until 10 am, 02/14/2017.
 * GitHub repository issues will be created whenever the assistants give us the
