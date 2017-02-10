@@ -30,11 +30,11 @@ control of the GitHub repository until 10 am, 02/14/2017.
 * GitHub repository issues will be created whenever the assistants give us the
 control of the GitHub repository until 10 am, 02/14/2017.
 * Research:
-  * Subject: creating Slack group
+  * Subject: Creating Slack group
   * Due Date: 10 pm, 02/10/2017
   * Assigned to: Gönül
 * Research:
-  * Subject: send links about Twitter API to group members
+  * Subject: Send links about Twitter API to group members
   * Due Date: 12 am, 02/10/2017
   * Assigned to: Mahmut
 
