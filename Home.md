@@ -1,39 +1,5 @@
 Welcome to the bounswe2017group5 wiki!
 
 
-# Group 5 Meeting Notes
-
-* Date : 02/10/2017
-* Location : BM Entrance
-
-* Participants:
-- Mahmut Karaca
-- Egemen Kaplan (Skype)
-- Yaşar Fatih Enes Yalçın
-- Gönül Aycı
-- Berkay Özerbay
-- İlkay Ramazan Pala
-- Murat Karaman
-
-* Outline
-- Groupwise decisions
-We have chosen a communicator (Gönül Aycı). And gathered our GitHub usernames. 
-Meeting notes will be taken in turns. Weekly meetings will be taken at 5 pm
-every Thursday if everyone agrees.
-- We decided to create a Slack group to control our documents and work better.
-- We have created a folder on Google Drive to work on some documents simultaneously
-with other collaborators.
-
-
-* Action Items
-- Personal GitHub pages will be created, whenever the assistants give us the
-control of the GitHub repository until 10 am, 02.14.2017.
-- GitHub repository issues will be created whenever the assistants give us the
-control of the GitHub repository until 10 am, 02.14.2017.
-- Slack group will be created by Gönül until 10 pm, 02.10.2017. 
-- Mahmut will send links about Twitter API to group members until 12 pm 02.10.2017
-
-
-
 
 
