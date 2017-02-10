@@ -24,7 +24,7 @@ every Thursday if everyone agrees.
 with other collaborators.
 
 
-** Action Items**
+**Action Items**
 - Personal GitHub pages will be created, whenever the assistants give us the
 control of the GitHub repository until 10 am, 02.14.2017.
 - GitHub repository issues will be created whenever the assistants give us the
