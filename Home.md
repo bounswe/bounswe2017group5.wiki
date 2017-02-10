@@ -26,11 +26,11 @@ with other collaborators.
 
 **Action Items**
 - Personal GitHub pages will be created, whenever the assistants give us the
-control of the GitHub repository until 10 am, 02.14.2017.
+control of the GitHub repository until 10 am, 02/14/2017.
 - GitHub repository issues will be created whenever the assistants give us the
-control of the GitHub repository until 10 am, 02.14.2017.
-- Slack group will be created by Gönül until 10 pm, 02.10.2017. 
-- Mahmut will send links about Twitter API to group members until 12 pm 02.10.2017
+control of the GitHub repository until 10 am, 02/14/2017.
+- Slack group will be created by Gönül until 10 pm, 02/10/2017. 
+- Mahmut will send links about Twitter API to group members until 12 pm 02/10/2017
 
 
 
