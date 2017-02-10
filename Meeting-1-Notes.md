@@ -1,5 +1,3 @@
-Welcome to the bounswe2017group5 wiki!
-
 # Meeting Notes-1
 
  **Date** : 02/10/2017 <br>
