@@ -9,5 +9,5 @@ A passionate coder, music lover, beginner speedrunner combined with extreme lazi
 * Exceptionally good at rhythm/music games.
 
 ### Contact Information
-* E-mail : mahmutkaraca95@gmail.com
+* E-mail : mahmutkaraca95 [at] gmail [dot] com
 * Skype : triforce333
