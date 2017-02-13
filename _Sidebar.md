@@ -2,7 +2,7 @@
 ### Group Members
 ___
 1. [Gonul AYCI (communicator)](/bounswe/bounswe2017group5/wiki/aycignl)
-2. Irem ULUTAS
+2. [Irem ULUTAS](/bounswe/bounswe2017group5/wiki/Irem-Ulutas)
 3. [Mahmut KARACA](/bounswe/bounswe2017group5/wiki/Mahmut-Karaca)
 4. [Egemen KAPLAN](/bounswe/bounswe2017group5/wiki/Egemen-Kaplan)
 5. [Yasar Fatih Enes YALCIN](/bounswe/bounswe2017group5/wiki/Yaşar-Fatih-Enes-Yalçın)
