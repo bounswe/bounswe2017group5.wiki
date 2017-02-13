@@ -8,4 +8,3 @@ ___
 
 # Useless Links
 ___
-[API Research](/)
