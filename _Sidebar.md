@@ -4,7 +4,7 @@ ___
 1. [Gonul AYCI](/bounswe/bounswe2017group5/wiki/aycignl)
 2. Irem ULUTAS
 3. [Mahmut KARACA](/bounswe/bounswe2017group5/wiki/Mahmut-Karaca)
-4. Egemen KAPLAN
+4. [Egemen KAPLAN](/bounswe/bounswe2017group5/wiki/Egemen-Kaplan)
 5. [Yasar Fatih Enes YALCIN](/bounswe/bounswe2017group5/wiki/Yaşar-Fatih-Enes-Yalçın)
 6. [Berkay OZERBAY](/bounswe/bounswe2017group5/wiki/Berkay-Özerbay)
 7. [Ilkay Ramazan PALA](/bounswe/bounswe2017group5/wiki/Morgazipa)  
