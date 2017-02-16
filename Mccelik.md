@@ -1,4 +1,4 @@
-An inquisitive encoder who loves to learn new things. 
+An inquisitive encoder in Computer Engineering department in Boğaziçi University.
 
 
 # **Contact Information**
