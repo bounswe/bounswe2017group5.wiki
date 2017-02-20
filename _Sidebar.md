@@ -17,4 +17,4 @@ ___
 
 ### Meetings
 ___
-* [Meeting 1](/bounswe/bounswe2017group5/wiki/Meeting-1-Notes)
+* [Meeting 1 - 10.02.2017](/bounswe/bounswe2017group5/wiki/Meeting-1-Notes)
