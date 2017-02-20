@@ -2,7 +2,7 @@
 
 TEST
 
-| Audience      | Purpose       | Delivery Method | Where         | Delivery Frequency | Communicator(s)|
+| Audience      | Purpose       | Delivery Method | Where         | Delivery Frequency | Communicators|
 | ------------- | ------------- | -------------   | ------------- | -------------      |  ------------- |
 | Team Members  | Discuss and Give Feedback About The Project  | Slack    | Mobile & Web Platform  | Every Necessary Moment       | All Team Members   |
 | Team Members  | For Urgent Issues | Whatsapp    | Mobile & Web Platform  | Every Necessary Moment       | All Team Members   |
