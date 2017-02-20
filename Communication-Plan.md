@@ -19,7 +19,7 @@
 | Team Members  | Sharing Documents  | Google Drive    | Web Platform  | Every Necessary Moment       | All Team Members   |
 | Team Members  | Submission of Project Materials  | GitHub    | Web Platform  | Every Necessary Moment       | All Team Members   |
 | Team Members and Instructors | Evaluation of Status and Review The Improvements  | Meeting    | Any Available Room in BM or Instructor's Office  | Once a Month     | Gönül AYCI   |
-| Team Members and Customer  | Discuss The Fundamental and Confusing Part of Project  | Meeting    | Any Available Room in BM or Customer's Office  | Twice a Month     | Gönül AYCI   |
+| Team Members and Customer  | Discuss The Fundamental, Necessary, and Confusing Part of Project  | Meeting    | Any Available Room in BM or Customer's Office  | Twice a Month     | Gönül AYCI   |
 
 
 
