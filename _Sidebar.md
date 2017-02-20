@@ -11,9 +11,12 @@ ___
 8. [Murat KARAMAN](/bounswe/bounswe2017group5/wiki/Murat-Karaman)
 9. [Mucahit Mehmet Celik](/bounswe/bounswe2017group5/wiki/Mccelik)
 
-### API Research
+###Project Materials
 ___
-* [Twitter API](https://github.com/bounswe/bounswe2017group5/wiki/Twitter-API)<br>
+* **Initial Plan**
+  * [Communication Plan](https://github.com/bounswe/bounswe2017group5/wiki/Communication-Plan)
+* **Research Plan**
+  * [API Research](https://github.com/bounswe/bounswe2017group5/wiki/Twitter-API)
 
 ### Meetings
 ___
