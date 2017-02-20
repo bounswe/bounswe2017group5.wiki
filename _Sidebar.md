@@ -11,7 +11,7 @@ ___
 8. [Murat KARAMAN](/bounswe/bounswe2017group5/wiki/Murat-Karaman)
 9. [Mucahit Mehmet Celik](/bounswe/bounswe2017group5/wiki/Mccelik)
 
-###Project Materials
+###Project
 ___
 * [Requirements](https://github.com/bounswe/bounswe2017group5/wiki/Requirements)
 * **Initial Plan**
