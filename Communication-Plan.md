@@ -1,6 +1,15 @@
 **This page is currently a draft. We will improve it soon.** <br>
 
-TEST
+
+| Audience      | Description     | 
+| ------------ | -------------   |
+| Team Members     | Every person in the project development team. Gönül AYCI, Mahmut KARACA, Yaşar Fatih Enes YALÇIN, Egemen KAPLAN, Berkay ÖZERBAY, Murat KARAMAN, İlkay Ramazan PALA, Mücahit Mehmet ÇELİK are members of group fıve at Bogazici university CmpE 352 course.      |
+| Customer   | Özlem ŞİMŞEK. She is one of the assistants of Dr. Üsküdarlı responsible for this project.    |
+| Instructors     | Dr. Üsküdarlı, Arda ÇELEBİ, Ahmet Cihat BAKTIR, Can TUNCA. Dr. Üsküdarlı is a faculty member at the department of Computer Engineering department in Boğaziçi University. Others are assistants of Dr. Üsküdarlı responsible for this project. They will follow the project regularly. We will have monthly meetings to review the improvements.       |
+ 
+
+
+
 
 | Audience      | Purpose       | Delivery Method | Where         | Delivery Frequency | Communicators  |
 | ------------- | ------------- | -------------   | ------------- | -------------      |  ------------- |
