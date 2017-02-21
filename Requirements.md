@@ -47,7 +47,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;2.2.3) System shall send a verification mail to users just after their registration process.  
 &nbsp;&nbsp;2.3) **Reliability**  
 &nbsp;&nbsp;&nbsp;&nbsp;2.3.1) The system should recover itself as soon as possible in the case of failure.  
-&nbsp;&nbsp;&nbsp;&nbsp;2.3.2) The system should not be accept&nbsp;&nbsp;pop-up ads , even standard advertisements.  
+&nbsp;&nbsp;&nbsp;&nbsp;2.3.2) The system should not be accept&nbsp;&nbsp;pop-up ads, even standard advertisements.  
 &nbsp;&nbsp;2.4) **Annotations**  
 &nbsp;&nbsp;&nbsp;&nbsp;2.4.1)Content must be able to be annotated using W3C web annotation protocol.  
 &nbsp;&nbsp;&nbsp;&nbsp;2.4.2) A web browser plugin (Firefox) that enables users to create and visualize annotations for cultural heritage must be provided.  
