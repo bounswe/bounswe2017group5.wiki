@@ -1,5 +1,3 @@
-> **This page is currently a draft. We will improve it soon.** <br>
-
 1) **Functional Requirements**  
 &nbsp;&nbsp;1.1) **User-side Requirements**  
 &nbsp;&nbsp;&nbsp;&nbsp;1.1.1) **Members**  
