@@ -1,13 +1,13 @@
 1) **Functional Requirements**  
 &nbsp;&nbsp;1.1) **User-side Requirements**  
 &nbsp;&nbsp;&nbsp;&nbsp;1.1.1) **Members**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.1) Members shall be able to create items of interest in the forms of video, text, and image.. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.1) Members shall be able to create items of interest in the forms of video, text, and image..  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.1.1) Members shall be able to interact with these items of interest and contribute their own materials to the subject at hand.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.2) Members shall be able to choose the areas that they’re interested in.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.3) Members shall be able to browse the news feed that is created for themselves. (see 1.2.2)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.4) Members should be able to set privacy options for the content they created. They should be able to hide their content from non-members or from some other members in the community.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.5) Members should be able to choose the other members that are mentioned in “1.1.1.4”.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.6) Members should be able to create text, image or video content. The content created by members will be named “post”s in this document. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.6) Members should be able to create text, image or video content. The content created by members will be named “post”s in this document.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.6.1) Content owners should be able to set privacy options.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.7) Members should be able to create interest groups.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.7.1) Members can subscribe to interest groups to receive notifications whenever there is a new activity.  
