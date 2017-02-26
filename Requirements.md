@@ -3,7 +3,6 @@
 * **Member:** The user who registered into system with his/her password and e-mail.
 * **Non-member:** The user who use the system without log in.
 * **Post:** A comment, picture or other media that is posted on the user’s profile page.
-* **Abuse Report:**
 * **User-Friendly:**software interface that is compatible with its user's ability to use it easily and successfully.
 * **Encryption:**The process of encoding passwords in such a way that only authorized parties can access it.
 * **Database:** An organized collection of data.
