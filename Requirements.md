@@ -1,3 +1,26 @@
+##Glossary
+* **System:**
+* **Encryption:**
+* **System:**
+* **System:**
+* **System:**
+* **System:**
+* **System:**
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 1) **Functional Requirements**  
 &nbsp;&nbsp;1.1) **User-side Requirements**  
 &nbsp;&nbsp;&nbsp;&nbsp;1.1.1) **Members**  
