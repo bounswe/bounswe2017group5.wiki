@@ -15,7 +15,7 @@
 * **Pop-up Ads:** A form of online advertising that are intended to attract web traffic or capture email addresses.
 * **Registration Process:** Process for non-members including filling the e-mail box, choosing a password and clicking the verification mail that has been sent to non-member's e-mail.
 * **Third Parties:** An entity that is involved in some way in a system that is primarily between two other entities.
-* **Verification Mail:** An e-mail that is sent to non-members e-mail address during registration process.
+* **Verification Mail:** An e-mail that is sent to non-members' e-mail address during registration process.
 
 
 
