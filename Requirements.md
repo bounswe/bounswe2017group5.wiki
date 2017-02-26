@@ -1,11 +1,22 @@
 ##Glossary
-* **System:**
-* **Encryption:**
-* **System:**
-* **System:**
-* **System:**
-* **System:**
-* **System:**
+* **System:** Software that can be used through the web or mobile applications. 
+* **Member:** The user who registered into system with his/her password and e-mail.
+* **Non-member:** The user who use the system without log in.
+* **Post:** A comment, picture or other media that is posted on the user’s profile page.
+* **Abuse Report:**
+* **User-Friendly:**software interface that is compatible with its user's ability to use it easily and successfully.
+* **Encryption:**The process of encoding passwords in such a way that only authorized parties can access it.
+* **Database:** An organized collection of data.
+* **Password:** A sequence of characters used for user authentication to access their account.
+* **Follower:** Person who subscribe to someones's content so he/she can receive them.
+* **News Feed:** List of newly published content on a website or application.
+* **Interest Group:** 
+* **Ill-behaving user:** User who use the system in an undesired way, annoy other users and share inappropriate contents.  
+* **Moderator:** Person who manages an interest group and takes care of problems occured in that group.
+* **Pop-up Ads:** A form of online advertising that are intended to attract web traffic or capture email addresses.
+* **Registration Process:** Process for non-members including filling the e-mail box, choosing a password and clicking the verification mail that has been sent to non-member's e-mail.
+* **Third Parties:** An entity that is involved in some way in a system that is primarily between two other entities.
+* **Verification Mail:** An e-mail that is sent to non-members e-mail address during registration process.
 
 
 
