@@ -13,7 +13,7 @@ ___
 
 ###Project
 ___
-* [Requirements](https://github.com/bounswe/bounswe2017group5/wiki/Requirements-Analysis)
+* [Requirements Analysis](https://github.com/bounswe/bounswe2017group5/wiki/Requirements-Analysis)
 * **Initial Plan**
   * [Communication Plan](https://github.com/bounswe/bounswe2017group5/wiki/Communication-Plan)
 * **Research Plan**
