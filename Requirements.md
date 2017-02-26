@@ -4,12 +4,12 @@
 * **Non-member:** The user who use the system without log in.
 * **Post:** A comment, picture or other media that is posted on the user’s profile page.
 * **User-Friendly:**software interface that is compatible with its user's ability to use it easily and successfully.
-* **Encryption:**The process of encoding passwords in such a way that only authorized parties can access it.
+* **Encryption:** The process of encoding passwords in such a way that only authorized parties can access it.
 * **Database:** An organized collection of data.
 * **Password:** A sequence of characters used for user authentication to access their account.
 * **Follower:** Person who subscribe to someones's content so he/she can receive them.
 * **News Feed:** List of newly published content on a website or application.
-* **Interest Group:** 
+* **Interest Group:** Group of people who wants to share contents and talk about a specific interest.
 * **Ill-behaving user:** User who use the system in an undesired way, annoy other users and share inappropriate contents.  
 * **Moderator:** Person who manages an interest group and takes care of problems occured in that group.
 * **Pop-up Ads:** A form of online advertising that are intended to attract web traffic or capture email addresses.
