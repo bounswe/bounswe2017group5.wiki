@@ -18,18 +18,7 @@
 * **Verification Mail:** An e-mail that is sent to non-members' e-mail address during registration process.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
+##Requirements
 
 1) **Functional Requirements**  
 &nbsp;&nbsp;1.1) **User-side Requirements**  
