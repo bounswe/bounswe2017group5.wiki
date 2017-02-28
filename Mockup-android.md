@@ -11,13 +11,13 @@
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/5.PNG]]
 # Personal home options: Mahmut can show new posts, joined groups activities. If he wants, he can log out from the app.
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/6.PNG]]
-# This is one of category page which includes 'Metal' keyword. You can show all alternatives in the list.
+# This is one of category page which includes 'Metal' keyword. Mahmut can show all alternatives in the list.
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/7.PNG]]
 # Group settings: Mahmut can also want to create a new group. If he wants to do this, he needs to fill in the blanks with suitable words.
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/8.PNG]]
 # Profile settings: If he wants to change his profile information, he can change his username, and e-mail and then save them from this page.
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/9.PNG]]
-# Actually, you can also create a new group and invite people to join it.
+# Actually, he can also create a new group and invite people to join it.
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/10.png]]
 # Profile page: This is your profile page. You can show your communities and posts. 
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/11.PNG]]
