@@ -11,7 +11,7 @@
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/5.PNG]]
 # Navigation Drawer, Mahmut can user it to navigate through the app, or log out if he wants. 
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/6.PNG]]
-# This is one of category page which includes 'Metal' keyword. Mahmut can show all alternatives in the list.
+# This is the extended groups list. Longer version of the one in the navigation drawer.
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/7.PNG]]
 # Group settings: Mahmut can also want to create a new group. If he wants to do this, he needs to fill in the blanks with suitable words.
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/8.PNG]]
@@ -19,5 +19,5 @@
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/9.PNG]]
 # Actually, he can also create a new group and invite people to join it.
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/10.png]]
-# Profile page: This is his profile page. He can show his communities and posts. 
+# Profile page: This is his profile page. The user who is viewing this page can see the same groups they're in with Mahmut Karaca.
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/11.PNG]]
