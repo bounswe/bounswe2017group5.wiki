@@ -19,5 +19,5 @@
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/9.PNG]]
 # Actually, he can also create a new group and invite people to join it.
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/10.png]]
-# Profile page: This is your profile page. You can show your communities and posts. 
+# Profile page: This is his profile page. He can show his communities and posts. 
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/11.PNG]]
