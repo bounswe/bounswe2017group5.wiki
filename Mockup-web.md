@@ -1,1 +1,23 @@
 ## Web
+# Homepage
+[[https://github.com/bounswe/bounswe2017group5/blob/master/images/web_sorted/1.png]]
+# Sign Up: This is signup form. A new user can sign up by filling essential information. 
+[[https://github.com/bounswe/bounswe2017group5/blob/master/images/web_sorted/2.png]]
+# Login page: In this page, the user can login to his account with his username or e-mail and password.
+[[https://github.com/bounswe/bounswe2017group5/blob/master/images/web_sorted/3.png]]
+# Profile page: This is Mahmut's profile page. It includes his posts, joined groups, settings, and more options.
+[[https://github.com/bounswe/bounswe2017group5/blob/master/images/web_sorted/4.png]]
+# Search a group: Mahmut want to search a Metal group, he just need to write Metal into the search box.
+[[https://github.com/bounswe/bounswe2017group5/blob/master/images/web_sorted/5.png]]
+# Group page: Mahmut can find information about the Metal group such as description, the number of followers, posts, and so on. You can join this group just click the join button.
+[[https://github.com/bounswe/bounswe2017group5/blob/master/images/web_sorted/6.png]]
+# Join a Group: When Mahmut joins this group, he can share a new post.
+[[https://github.com/bounswe/bounswe2017group5/blob/master/images/web_sorted/7.png]]
+# Create a new group: Mahmut can also want to create a new group. If he wants to do this, he needs to fill in the blanks with suitable words. 
+[[https://github.com/bounswe/bounswe2017group5/blob/master/images/web_sorted/8.png]]
+# 
+[[https://github.com/bounswe/bounswe2017group5/blob/master/images/web_sorted/9.png]]
+#
+[[https://github.com/bounswe/bounswe2017group5/blob/master/images/web_sorted/10.png]]
+#
+[[https://github.com/bounswe/bounswe2017group5/blob/master/images/web_sorted/11.png]]
