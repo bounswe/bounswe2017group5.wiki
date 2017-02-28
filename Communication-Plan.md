@@ -1,5 +1,4 @@
-Communication Plan
------
+
 | Audience      | Purpose       | Delivery Method | Where         | Delivery Frequency | Communicators  |
 | ------------- | ------------- | -------------   | ------------- | -------------      |  ------------- |
 | Team Members  | Discuss and Give Feedback About The Project  | Slack    | Mobile & Web Platform  | Every Necessary Moment       | All Team Members   |
