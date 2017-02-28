@@ -15,9 +15,9 @@
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/web_sorted/7.png]]
 # Create a new group: Mahmut can also want to create a new group. If he wants to do this, he needs to fill in the blanks with suitable words. 
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/web_sorted/8.png]]
-# He can show privacy settings option on his page. 
+# He can see privacy settings option on his page. 
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/web_sorted/9.png]]
 # Profile page: This is Mahmut's profile page. It includes his posts, joined groups, settings, and more options.
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/web_sorted/10.png]]
-# Settings: If he wants to change his privacy settings, he can change the option in this page. He also shows blocked users.
+# Settings: If he wants to change his privacy settings, he can change the option in this page. He can also check out his previously blocked users.
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/web_sorted/11.png]]
