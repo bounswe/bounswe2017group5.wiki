@@ -1,23 +1,23 @@
 ## Android
-# 1. Homepage: In this page, you have more options.
+# Homepage
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/1.PNG]]
-# 2. Sign Up as User
+# Sign Up: This is signup form. A new user can sign up by filling essential information. 
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/2.PNG]]
-# 3. Personal home options: You can show new posts, your groups activities, and log out from the app.
-[[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/6.PNG]]
-# 4. News Feed page: In this page, you can find the others posts and comment on these posts.
+# News Feed page: In this page, you can find the others posts and comment on these posts. Irem, Egemen, and Mahmut share a post. 
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/3.PNG]]
-# 5. Search a group: When you search a group, you just need to type your keyword into the search box. You can show categories about your keyword such as metal in Groups and Users. 
+# Search a group: When Mahmut wants to search a Metal group, he just needs to write Metal into the search box. He can shows categories about the keyword such as metal in Groups and Users. 
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/4.PNG]]
-# 6. This is one of category page which includes 'Metal' keyword. You can show all alternatives in the list.
-[[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/7.PNG]]
-# 7. Group page: You searched one of your favorite group and then decided to join this group. You can read Metal group's description, show the posts in this group, and get more information about the group.
+# Group page: In this page, Mahmut can get information about the Metal group such as description of a group, the number of followers, posts, and so on. He can join this group just click the join button.
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/5.PNG]]
-# 8. Actually, you can also create a new group and invite people to join it.
-[[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/10.png]]
-# 9. Profile page: This is your profile page. You can show your communities and posts. 
-[[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/11.PNG]]
-# 10. Group settings
+# Personal home options: You can show new posts, your groups activities, and log out from the app.
+[[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/6.PNG]]
+# This is one of category page which includes 'Metal' keyword. You can show all alternatives in the list.
+[[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/7.PNG]]
+# Group settings
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/8.PNG]]
-# 11. Profile settings: If you want to change your profile information, you can change your username, and e-mail and then save them from this page.
+# Profile settings: If he wants to change his profile information, he can change his username, and e-mail and then save them from this page.
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/9.PNG]]
+# Actually, you can also create a new group and invite people to join it.
+[[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/10.png]]
+# Profile page: This is your profile page. You can show your communities and posts. 
+[[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/11.PNG]]
