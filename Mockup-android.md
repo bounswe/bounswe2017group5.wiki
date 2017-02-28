@@ -7,7 +7,7 @@
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/3.PNG]]
 # Search a group: When Mahmut wants to search a Metal group, he just needs to write Metal into the search box. He can show categories about the keyword such as metal in Groups and Users. 
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/4.PNG]]
-# Group page: In this page, Mahmut can get information about the Metal group such as description of a group, the number of followers, posts, and so on. He can join this group just click the join button.
+# Group page: In this page, Mahmut can get information about the Metal group such as the description of a group, the number of followers, posts, and so on. He can join this group just click the join button.
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/5.PNG]]
 # Personal home options: Mahmut can show new posts, joined groups activities. If he wants, he can log out from the app.
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/6.PNG]]
