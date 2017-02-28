@@ -9,9 +9,10 @@
 | Team Members and Customer  | Discuss The Fundamental, Necessary, and Confusing Part of Project  | Meeting    | Any Available Room in BM or Customer's Office  | Twice a Month     | Gönül AYCI   |
 
 
+Who is who?
+-----
 
-
-| Audience      | Description     | 
+| Audience      |      | 
 | ------------ | -------------   |
 | Team Members     | Every person in the project development team. Gönül AYCI, İrem ULUTAŞ, Mahmut KARACA, Yaşar Fatih Enes YALÇIN, Egemen KAPLAN, Berkay ÖZERBAY, Murat KARAMAN, İlkay Ramazan PALA, Mücahit Mehmet ÇELİK are members of group five at Bogazici university CmpE 352 course.      |
 | Customer   | Özlem ŞİMŞEK. She is one of the assistants of Dr. Üsküdarlı responsible for this project. There will be bi-weekly meetings.    |
