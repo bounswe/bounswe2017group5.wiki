@@ -9,7 +9,7 @@
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/4.PNG]]
 # Group page: In this page, Mahmut can get information about the Metal group such as the description of a group, the number of followers, posts, and so on. He can join this group just click the join button.
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/5.PNG]]
-# Personal home options: Mahmut can show new posts, joined groups activities. If he wants, he can log out from the app.
+# Navigation Drawer, Mahmut can user it to navigate through the app, or log out if he wants. 
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/6.PNG]]
 # This is one of category page which includes 'Metal' keyword. Mahmut can show all alternatives in the list.
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/7.PNG]]
