@@ -17,7 +17,7 @@
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/10.png]]
 # 9. Profile page: This is your profile page. You can show your communities and posts. 
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/11.PNG]]
-# 10. 
+# 10. Group settings
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/8.PNG]]
 # 11. Profile settings: If you want to change your profile information, you can change your username, and e-mail and then save them from this page.
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/9.PNG]]
