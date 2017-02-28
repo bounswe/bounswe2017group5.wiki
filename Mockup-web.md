@@ -7,7 +7,7 @@
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/web_sorted/3.png]]
 # Mahmut can change settings, delete his group.
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/web_sorted/4.png]]
-# Search a group: When Mahmut wants to search a Metal group, he just needs to write Metal into the search box. He can shows categories about the keyword such as metal in Groups and Users. 
+# Search a group: When Mahmut wants to search a Metal group, he just needs to write Metal into the search box. He can show the categories about the keyword such as metal in Groups and Users. 
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/web_sorted/5.png]]
 # Group page: Mahmut can find information about the Metal group such as the description of a group, the number of followers, posts, and so on. He can join this group just click the join button.
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/web_sorted/6.png]]
