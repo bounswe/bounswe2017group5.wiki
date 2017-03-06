@@ -21,7 +21,7 @@
 * User shall be able to log into the system.
 
 
-# **Use case # **: 
+# **Use case #2**: 
 
 **Name**: Sharing a Post <br>
 
@@ -44,3 +44,24 @@
 
 * Post is shared on the group page as the user wants.
 * If this page is ended up in success, the user is directed to the group page which he/she just shared a post.
+
+# **Use Case #3**:
+
+**Name**: Change Profile Information <br>
+
+**Actor(s)**: Registered Users <br>
+
+**Preconditions**: User must be logged in. <br>
+
+**Steps**: 
+
+* User clicks his/her profile button.
+* On his/her profile page, user clicks "Edit Profile Info".
+* On the new page, user selects the information type s/he wants to change.
+* If the changed information is not valid as it stands, this will be reported 
+  by red color and "Save Changes" button will be grayed out.
+* When all the changes are valid, user clicks "Save Changes" to save the changes.
+
+**Postconditions**:
+* User has successfully changed his profile information which is possibly visible
+  to other users.
