@@ -24,32 +24,21 @@
 # **Use case # **: 
 
 **Name**: Sharing a Post <br>
-
 **Actor(s)**: Registered User <br>
-
 **Preconditions**: User must be logged in. <br>
-
 
 **Steps**:
 
 * User clicks his profile button.
-
 * Profile page is shown.
-
 * User selects a group from his/her group list.
-
 * The  Group page is shown.
-
 * User clicks the box just above the share button.
-
 * User writes post’s content and can add other materials(video,  picture) to his/her post.
-
 * User click the share button.
-
 * System takes information, share it on the group page.
 
 **Postconditions**:
 
 * Post is shared on the group page as the user wants.
-
 * If this page is ended up in success, the user is directed to the group page which he/she just shared a post.
