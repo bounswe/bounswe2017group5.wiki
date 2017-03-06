@@ -1,1 +1,1 @@
-[[https://github.com/bounswe/bounswe2017group5/blob/master/images/UseCaseDiagram.png]]
+[[https://github.com/bounswe/bounswe2017group5/blob/master/images/use%20case%20diagram.png]]
