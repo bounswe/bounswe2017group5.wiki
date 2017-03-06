@@ -57,7 +57,7 @@
 
 * User clicks his/her profile button.
 * On his/her profile page, the user clicks "Edit Profile Info".
-* On the new page, the user selects the information type s/he wants to change.
+* On the new page, the user selects the information type he/she wants to change.
 * If the changed information is not valid as it stands, this will be reported 
   by red color and "Save Changes" button will be grayed out.
 * When all the changes are valid, the user clicks "Save Changes" to save the changes.
