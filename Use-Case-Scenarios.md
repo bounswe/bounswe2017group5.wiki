@@ -56,12 +56,40 @@
 **Steps**: 
 
 * User clicks his/her profile button.
-* On his/her profile page, user clicks "Edit Profile Info".
-* On the new page, user selects the information type s/he wants to change.
+* On his/her profile page, the user clicks "Edit Profile Info".
+* On the new page, the user selects the information type s/he wants to change.
 * If the changed information is not valid as it stands, this will be reported 
   by red color and "Save Changes" button will be grayed out.
-* When all the changes are valid, user clicks "Save Changes" to save the changes.
+* When all the changes are valid, the user clicks "Save Changes" to save the changes.
 
 **Postconditions**:
 * User has successfully changed his profile information which is possibly visible
   to other users.
+
+
+# **Use Case #4**:
+
+**Name**: Handling a case of forgotten password <br>
+
+**Actor(s)**: Registered user <br>
+
+**Preconditions**: There should be no open session on the client. <br>
+
+**Description:** A registered user resets his/her password when he/she is not able to login to his/her account since he/she cannot remember the password.
+
+**Steps**: 
+* User opens the login page.
+* User presses the password recovery button.
+* A password recovery page comes up and asks the user to input his/her registered e-mail account.
+* User gives the required information and confirms.
+* System sends an e-mail, which includes a link to help user reset his/her password, to the specified account.
+* User clicks on the link.
+* A new page comes up and asks the user his/her new password. The user must select a password that fulfills the password conditions specified on “Use case #1”. This password must be entered twice.
+* User gives the required information and confirms. 
+* User is lead to the home page.
+
+**Postconditions:**
+* The new password has to replace the old one immediately.
+* User can login safely with his/her new password.
+
+
