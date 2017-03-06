@@ -11,7 +11,7 @@
 
 **Steps**:
 * User will click to register button.
-* Select an e-mail address and password. There should not be another account with this dress and Password must be 8-32 char long. Password include at least one uppercase letter and a special character. The registration conditions.
+* Select an e-mail address and password. There should not be another account with this address and the password must be 8-32 char long. Password include at least one uppercase letter and a special character. The registration conditions.
 * Receives confirmation e-mail.
 * Clicks on the confirmation link.
 * Account will be created.
