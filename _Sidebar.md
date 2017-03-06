@@ -21,6 +21,8 @@ ___
 * Mockups
   * [Web](https://github.com/bounswe/bounswe2017group5/wiki/Mockup-web)
   * [Android](https://github.com/bounswe/bounswe2017group5/wiki/Mockup-android)
+* [Use Case Diagram](https://github.com/bounswe/bounswe2017group5/wiki/Use-Case-Diagram)
+* [Use Case Scenarios](https://github.com/bounswe/bounswe2017group5/wiki/Use-Case-Scenarios)
 
 ### Meetings
 ___
