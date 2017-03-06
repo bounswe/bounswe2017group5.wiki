@@ -48,7 +48,7 @@
 
 * System takes information, share it on the group page.
 
-**Post-conditions**:
+**Postconditions**:
 
 * Post is shared on the group page as the user wants.
 
