@@ -24,7 +24,9 @@
 # **Use case # **: 
 
 **Name**: Sharing a Post <br>
+
 **Actor(s)**: Registered User <br>
+
 **Preconditions**: User must be logged in. <br>
 
 **Steps**:
