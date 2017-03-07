@@ -92,4 +92,20 @@
 * The new password has to replace the old one immediately.
 * User can login safely with his/her new password.
 
+# **Use Case #5**:
 
+**Name**: Search a Group <br>
+
+**Actor(s)**: Registered and Unregistered User <br>
+
+**Goal**: Search topic that you want to join. <br>
+
+**Preconditions**: Both registered and unregistered users can search. <br>
+
+**Steps**:
+* User clicks on the search button and write keyword.
+* There can be more than one options which are in different categories such as groups, users, and so on.
+* User clicks on the search button and see the results.
+
+**Postconditions**:
+* System will search the groups with the criteria that user writes and show the results to the user.
