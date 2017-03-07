@@ -109,3 +109,20 @@
 
 **Postconditions**:
 * System will search the groups with the criteria that user writes and show the results to the user.
+
+# **Use Case #6**:
+
+**Name**: Ban Account <br>
+
+**Actor(s)**: Moderator <br>
+
+**Goal**: Ban account for ill-behavior user <br>
+
+**Preconditions**:  Moderator has authority <br>
+
+**Steps**:
+* Moderator determine the ill-behavior user.
+* Moderator take away this kind of user’s power, and ban it.
+
+**Postconditions**:
+* There is no ill-behavior user in the system after block the user from the system.
