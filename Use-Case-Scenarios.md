@@ -147,9 +147,12 @@
 
 #**Use Case #8**:
 
-**Name**: Follow a Topic <br><br>
-**Actor(s)**: Registered User <br><br>
-**Goal**: Join a group where you share the interest. <br><br>
+**Name**: Follow a Topic <br>
+
+**Actor(s)**: Registered User <br>
+
+**Goal**: Join a group where you share the interest. <br>
+
 **Preconditions**: Group must be a private one.
 
 **Steps**:
