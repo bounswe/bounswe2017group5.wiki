@@ -145,3 +145,18 @@
 * System should change the "Join" button into a "Joined" one immediately.
 * User should be able to contribute to the group's contents.
 
+#**Use Case #8**:
+
+**Name**: Follow a Topic <br><br>
+**Actor(s)**: Registered User <br><br>
+**Goal**: Join a group where you share the interest. <br><br>
+**Preconditions**: Group must be a private one.
+
+**Steps**:
+* User searches an interest group. (see Use Case #5)
+* User clicks on the Ask to Join button.
+
+**Postconditions**:
+* System should change the "Join" button into a "Joined" one when the moderator approves the user.
+* User should be able to contribute to the group's contents.
+
