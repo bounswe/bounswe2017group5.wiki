@@ -125,4 +125,4 @@
 * Moderator take away this kind of user’s power, and ban it.
 
 **Postconditions**:
-* There is no ill-behavior user in the system after block the user from the system.
+* There is no ill-behavior user in the system after blocking.
