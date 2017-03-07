@@ -105,7 +105,7 @@
 **Steps**:
 * User clicks on the search button and write keyword.
 * There can be more than one options which are in different categories such as groups, users, and so on.
-* User clicks on the search button and see the results.
+* User see the results.
 
 **Postconditions**:
 * System will search the groups with the criteria that user writes and show the results to the user.
