@@ -116,7 +116,7 @@
 
 **Actor(s)**: Moderator <br>
 
-**Goal**: Ban account for ill-behavior user <br>
+**Goal**: Ban account of ill-behavior user <br>
 
 **Preconditions**:  Moderator has authority <br>
 
