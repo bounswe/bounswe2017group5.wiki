@@ -1,4 +1,3 @@
-> **This page is currently a draft. We will improve it soon.**
 
 # **Use case #1**: 
 **Name**: Registration <br>
