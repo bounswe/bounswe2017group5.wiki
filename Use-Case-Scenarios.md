@@ -126,3 +126,22 @@
 
 **Postconditions**:
 * There is no ill-behavior user in the system after blocking.
+
+# **Use Case #7**:
+
+**Name**: Follow a Topic <br>
+
+**Actor(s)**: Registered User <br>
+
+**Goal**: Join a group where you share the interest. <br>
+
+**Preconditions**: Group must be a public one.
+
+**Steps**:
+* User searches an interest group. (see Use Case #5)
+* User clicks on the Join button.
+
+**Postconditions**:
+* System should change the "Join" button into a "Joined" one immediately.
+* User should be able to contribute to the group's contents.
+
