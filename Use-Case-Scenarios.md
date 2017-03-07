@@ -122,7 +122,7 @@
 
 **Steps**:
 * Moderator determine the ill-behavior user.
-* Moderator take away this kind of user’s power, and ban it.
+* Moderator take away this kind of user’s power and ban it.
 
 **Postconditions**:
 * There is no ill-behavior user in the system after blocking.
