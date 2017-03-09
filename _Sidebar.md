@@ -18,7 +18,7 @@ ___
   * [Communication Plan](https://github.com/bounswe/bounswe2017group5/wiki/Communication-Plan)
 * **Research Plan**
   * [API Research](https://github.com/bounswe/bounswe2017group5/wiki/Twitter-API)
-* Mockups
+* **Mockups**
   * [Web](https://github.com/bounswe/bounswe2017group5/wiki/Mockup-web)
   * [Android](https://github.com/bounswe/bounswe2017group5/wiki/Mockup-android)
 * [Use Case Diagram](https://github.com/bounswe/bounswe2017group5/wiki/Use-Case-Diagram)
