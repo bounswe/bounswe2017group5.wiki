@@ -1,1 +1,1 @@
-![Class Diagram](/bounswe/bounswe2017group5/blob/master/images/Interestr%20Class%20Diagram.png)
+![Class Diagram](/bounswe/bounswe2017group5/blob/master/images/Interestr%20Class%20Diagram%202.png)
