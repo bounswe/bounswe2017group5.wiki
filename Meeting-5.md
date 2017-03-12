@@ -15,7 +15,10 @@
 
 **Meeting Outline**:
 * Revision of the previous homework.
+  * Revision of Use Case Diagram and Use Case Scenarios
+
 * New Homeworks
+  * Class Diagram and Sequence Diagram
 
 * Slack channels
   * Create new channels on Slack for class diagram.
@@ -27,6 +30,9 @@
   * Due Date: 11.03.2017 10am.
 * Sequence diagram will be done based on notes written in the meeting:
   * By: Mahmut(Leader), Gönül, Mücahit, Enes(if required), Egemen.
+  * Due Date: 14.03.2017 10am.
+* Use Case Diagram will be revised based on feedbacks:
+  * By: Enes
   * Due Date: 14.03.2017 10am.
 
 
