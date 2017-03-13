@@ -22,7 +22,8 @@ ___
   * [Web](https://github.com/bounswe/bounswe2017group5/wiki/Mockup-web)
   * [Android](https://github.com/bounswe/bounswe2017group5/wiki/Mockup-android)
 * [Use Case Diagram](https://github.com/bounswe/bounswe2017group5/wiki/Use-Case-Diagram)
-* [Use Case Scenarios](https://github.com/bounswe/bounswe2017group5/wiki/Use-Case-Scenarios)
+* [Use Cases](https://github.com/bounswe/bounswe2017group5/wiki/Use-Case-Scenarios)
+* [Use Case Scenarios](https://github.com/bounswe/bounswe2017group5/wiki/Use-Case-Scenarioss)
 * [Class Diagram](/bounswe/bounswe2017group5/wiki/Class-Diagram)
 
 ### Meetings
