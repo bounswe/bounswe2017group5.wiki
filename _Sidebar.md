@@ -25,6 +25,7 @@ ___
 * [Use Cases](https://github.com/bounswe/bounswe2017group5/wiki/Use-Cases)
 * [Use Case Scenarios](https://github.com/bounswe/bounswe2017group5/wiki/Use-Case-Scenarios)
 * [Class Diagram](/bounswe/bounswe2017group5/wiki/Class-Diagram)
+* [Sequence Diagrams](/bounswe/bounswe2017group5/wiki/Sequence-Diagrams)
 
 ### Meetings
 ___
