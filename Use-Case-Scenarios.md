@@ -128,7 +128,7 @@
 
 # **Use Case #7**:
 
-**Name**: Follow a Topic <br>
+**Name**: Follow a Group <br>
 
 **Actor(s)**: Registered User <br>
 
