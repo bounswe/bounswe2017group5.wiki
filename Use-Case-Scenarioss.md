@@ -1,0 +1,15 @@
+  
+# **Mahmut, Guest User**  
+  
+Mahmut is a motorcycle rider. He wants to find the other people in his city who share this interest with him. Thus he types "Motorcycle Lovers" on his browser. He finds a webpage, where it is stated to be a platform of interest based communities. He goes up to the search bar and types "Motorcycle Lovers" and clicks on the search button.
+All the search results are presented. He checks the location information of the groups and finds the group which is located in his residence. He clicks on the name of the group and the link leads him to the content in this group. He then sees the content shared by the members of the group. He sees a question on choice of different brands and wants to state his opinion on which motorcycle brand is better. When he clicks on the comment space, he sees a warning stating that in order to comment on a content, he has to be a member of the group. So, he finds the join group link on the top of the group page. But then again a new warning pops up, he must be a member of the community to join groups. He then clicks the register button and signs up with his email address. He then receives a confirmation mail. After he registers, he edits his profile by clicking on the "Edit Profile Info" button on his profile page and then he clicks "Save Changes" to save his edited personal information. He clicks on the "Join" button and becomes a member of the motorcycle group within his location. He then answers the question on motorcycle brand and moves on to find a content on the soonest meeting.  
+  
+
+# **Sarah, Registered User**  
+
+Sarah is interested in world cuisines. She is a an active member of Interestr's cuisine groups, such as Chinese Cuisine, Italian Cuisine etc. She recently discovers an awesome Tikka Masala recipe which ended up being a delicious meal. She wants to share this recipe for the other food lovers to make use of it. So, she searched the Indian Cuisine groups first. After clicking on the group name, she sees the group's main page. She clicks on the box just above the share button. She writes the recipe step by step and adds some photos of her amazing meal to the post. Just before sharing the content she just created, she sets the privacy settings. She thinks this content should only be seen by the members of this particular group so selects the privacy accordingly. Then she clicks on the "Share" button and sees her content published on the "Indian Cuisine" group.
+  
+    
+# **Daenerys, Moderator**  
+  
+Daenerys is in charge of the serenity of the Interestr Community. Therefore, she needs to make sure that the members are not misbehaving. For this reason, she logs in as always and checks her notifications. There are some reports of ill behaviors of several users. She checks the reported contents to decide whether they really pose a problem according to the Terms&Conditions of the community. So, she eliminates some of the reported ill behaving users on a daily basis in order to provide serenity within the society.
