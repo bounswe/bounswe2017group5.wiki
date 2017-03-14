@@ -34,6 +34,8 @@
 * Use Case Diagram will be revised based on feedbacks:
   * By: Enes
   * Due Date: 14.03.2017 10am.
-
+* Add Use Case Scenarios:
+  * By: Irem Ulutas
+  * Due date: 14.03.2017 10am.
 
 
