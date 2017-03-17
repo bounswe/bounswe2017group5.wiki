@@ -34,3 +34,4 @@ ___
 * [Meeting 3 - 23.02.2017](https://github.com/bounswe/bounswe2017group5/wiki/Meeting-3-Notes)
 * [Meeting 4 - 02.03.2017](https://github.com/bounswe/bounswe2017group5/wiki/Meeting-4-Notes)
 * [Meeting 5 - 09.03.2017](https://github.com/bounswe/bounswe2017group5/wiki/Meeting-5)
+* [Meeting 6 - 16.03.2017](https://github.com/bounswe/bounswe2017group5/wiki/Meeting-6)
