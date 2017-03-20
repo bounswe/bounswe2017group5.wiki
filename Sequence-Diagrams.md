@@ -10,6 +10,8 @@ Sequence Diagrams must be consistent with the [Class Diagram](/bounswe/bounswe20
   - Revised diagram: "Report an entity"
 - **v1.2**
   - Revised diagram: "Delete a content"
+- **v1.3**
+  - Revised diagram: "Edit Group"
 
 ## Login
 ![Login Diagram](/bounswe/bounswe2017group5/blob/master/images/sequenceDiagrams_all/loginDiagram.png)
@@ -30,7 +32,10 @@ Sequence Diagrams must be consistent with the [Class Diagram](/bounswe/bounswe20
 - **v1.1**  
   - Added.
 ## Edit Group
-![Edit Group](/bounswe/bounswe2017group5/blob/master/images/sequenceDiagrams_all/editGroupDiagram2.png)
+![Edit Group](/bounswe/bounswe2017group5/blob/master/images/sequenceDiagrams_all/editGroup.png)
+### Changelog
+- **v1.3**  
+  - Edited a typo.
 ## Report an Entity
 ![Report Entity](/bounswe/bounswe2017group5/blob/master/images/sequenceDiagrams_all/reportDiagram.png)
 ### Changelog
