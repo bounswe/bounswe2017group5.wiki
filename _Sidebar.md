@@ -1,6 +1,5 @@
 ## [Home](/bounswe/bounswe2017group5/wiki)
 ### Group Members
-uuuu
 ___
 1. [Gonul AYCI ](/bounswe/bounswe2017group5/wiki/aycignl)
 2. [Irem ULUTAS](/bounswe/bounswe2017group5/wiki/Irem-Ulutas)
