@@ -1,10 +1,13 @@
 # Sequence Diagrams
-We have created a few sequence diagrams that show main functionality of our classes. Each of our diagrams are versioned independently, so every diagram has its own changelog. The general changelog will only keep which diagrams were changed.  
+We have created a few sequence diagrams that show the main functionality of our classes. Each of our diagrams is versioned independently, so every diagram has its own changelog. The general changelog will only keep which diagrams were changed.  
   
-Sequence Diagrams must be consistent with the [Class Diagram](/bounswe/bounswe2017group5/wiki/Class-Diagram). To propose any changes on one of the diagrams, one might also required to propose changes to the [Class Diagram](/bounswe/bounswe2017group5/wiki/Class-Diagram) to keep them consistent.
+Sequence Diagrams must be consistent with the [Class Diagram](/bounswe/bounswe2017group5/wiki/Class-Diagram). To propose any changes on one of the diagrams, one might also require to propose changes to the [Class Diagram](/bounswe/bounswe2017group5/wiki/Class-Diagram) to keep them consistent.
 ### Changelog
 - **v1.0**
   - Initial release
+- **v2.0**
+  - Add diagram: "Join a group" 
+  - Revise diagram: "Report an entity"
 
 ## Login
 ![Login Diagram](/bounswe/bounswe2017group5/blob/master/images/sequenceDiagrams_all/loginDiagram.png)
@@ -12,15 +15,17 @@ Sequence Diagrams must be consistent with the [Class Diagram](/bounswe/bounswe20
 ![Register Diagram](/bounswe/bounswe2017group5/blob/master/images/sequenceDiagrams_all/registerDiagram.png)
 ## Edit User Profile
 ![Edit Profile Diagram](/bounswe/bounswe2017group5/blob/master/images/sequenceDiagrams_all/editProfileDiagram.png)
-## Delete Content
+## Delete Content
 ![Delete Content](/bounswe/bounswe2017group5/blob/master/images/sequenceDiagrams_all/deleteEntityDiagram.png)
 ## Create Group
 ![Create Group](/bounswe/bounswe2017group5/blob/master/images/sequenceDiagrams_all/createGroupDiagram.png)
-## Edit Group
+## Create Group
+![Join Group](/bounswe/bounswe2017group5/blob/master/images/sequenceDiagrams_all/joinGroup.png)
+## Edit Group
 ![Edit Group](/bounswe/bounswe2017group5/blob/master/images/sequenceDiagrams_all/editGroupDiagram2.png)
 ## Report an Entity
 ![Report Entity](/bounswe/bounswe2017group5/blob/master/images/sequenceDiagrams_all/reportDiagram.png)
-## Create Post
+## Create Post
 ![Create Post](/bounswe/bounswe2017group5/blob/master/images/sequenceDiagrams_all/createPostDiagram.png)
 ## Edit Post
 ![Edit Post](/bounswe/bounswe2017group5/blob/master/images/sequenceDiagrams_all/editContentDiagram.png)
