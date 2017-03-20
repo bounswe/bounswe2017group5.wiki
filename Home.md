@@ -44,6 +44,7 @@ ___
 ### Tools that are used in this project
 ___
 * Creately: https://creately.com/
+* Tom's Planner: https://www.tomsplanner.com/
 
 ### Useful Links
 ___
