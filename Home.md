@@ -43,6 +43,7 @@ ___
 
 ### Tools that are used in this project
 ___
+* Gimp: https://www.gimp.org/
 * Creately: https://creately.com/
 * Tom's Planner: https://www.tomsplanner.com/
 
