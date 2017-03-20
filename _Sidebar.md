@@ -16,6 +16,7 @@ ___
 * [Requirements Analysis](https://github.com/bounswe/bounswe2017group5/wiki/Requirements-Analysis)
 * **Initial Plan**
   * [Communication Plan](https://github.com/bounswe/bounswe2017group5/wiki/Communication-Plan)
+  * [Project Plan](/bounswe/bounswe2017group5/wiki/Project-Plan)
 * **Research Plan**
   * [API Research](https://github.com/bounswe/bounswe2017group5/wiki/Twitter-API)
 * **Mockups**
