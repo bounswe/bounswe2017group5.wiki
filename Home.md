@@ -4,7 +4,8 @@ ___
 
 Use the sidebar on the right to navigate through the wiki.
 ___
-
+## Useful Links
+___
 ### Tools that are used in this project
 ___
 * Gimp: https://www.gimp.org/
@@ -12,9 +13,7 @@ ___
 * Creately: https://creately.com/
 * Tom's Planner: https://www.tomsplanner.com/
 
-### Useful Links
-___
 
-### Useless Links
+## Useless Links
 ___
 http://www.theuselessweb.com/
