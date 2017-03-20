@@ -19,12 +19,18 @@ Sequence Diagrams must be consistent with the [Class Diagram](/bounswe/bounswe20
 ![Delete Content](/bounswe/bounswe2017group5/blob/master/images/sequenceDiagrams_all/deleteEntityDiagram.png)
 ## Create Group
 ![Create Group](/bounswe/bounswe2017group5/blob/master/images/sequenceDiagrams_all/createGroupDiagram.png)
-## Create Group
+## Join Group
 ![Join Group](/bounswe/bounswe2017group5/blob/master/images/sequenceDiagrams_all/joinGroup.png)
+### Changelog
+- **v1.1**  
+  - Added.
 ## Edit Group
 ![Edit Group](/bounswe/bounswe2017group5/blob/master/images/sequenceDiagrams_all/editGroupDiagram2.png)
 ## Report an Entity
 ![Report Entity](/bounswe/bounswe2017group5/blob/master/images/sequenceDiagrams_all/reportDiagram.png)
+### Changelog
+- **v1.1**  
+  - Replaced misplaced "connect()" and "connected" arrows.
 ## Create Post
 ![Create Post](/bounswe/bounswe2017group5/blob/master/images/sequenceDiagrams_all/createPostDiagram.png)
 ## Edit Post
