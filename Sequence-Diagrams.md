@@ -5,9 +5,9 @@ Sequence Diagrams must be consistent with the [Class Diagram](/bounswe/bounswe20
 ### Changelog
 - **v1.0**
   - Initial release
-- **v2.0**
-  - Add diagram: "Join a group" 
-  - Revise diagram: "Report an entity"
+- **v1.1**
+  - Added diagram: "Join a group" 
+  - Revised diagram: "Report an entity"
 
 ## Login
 ![Login Diagram](/bounswe/bounswe2017group5/blob/master/images/sequenceDiagrams_all/loginDiagram.png)
