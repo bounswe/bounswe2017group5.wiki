@@ -1,4 +1,5 @@
-##Glossary
+### Glossary
+
 * **System:** Software that can be used through the web or mobile applications. 
 * **Member:** The user who registered into system with his/her password and e-mail.
 * **Non-member:** The user who use the system without log in.
@@ -18,7 +19,7 @@
 * **Verification Mail:** An e-mail that is sent to non-members' e-mail address during registration process.
 
 
-##Requirements
+### Requirements
 
 1) **Functional Requirements**  
 &nbsp;&nbsp;1.1) **User-side Requirements**  
