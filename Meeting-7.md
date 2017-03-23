@@ -13,7 +13,7 @@
 **Meeting Outline**:
 * **Mock-Up revisions**  
   * Mock-ups, especially the [android mock-ups](/bounswe/bounswe2017group5/wiki/Mockup-android), seriously need a revision.  
-  * Mahmut will add a few, new mock-up to [web mock-ups](/bounswe/bounswe2017group5/wiki/Mockup-web), fix small mistakes in [web mock-ups](/bounswe/bounswe2017group5/wiki/Mockup-web), and completely redesign the [android mock-up]s(/bounswe/bounswe2017group5/wiki/Mockup-android).  
+  * Mahmut will add a few, new mock-up to [web mock-ups](/bounswe/bounswe2017group5/wiki/Mockup-web), fix small mistakes in [web mock-ups](/bounswe/bounswe2017group5/wiki/Mockup-web), and completely redesign the [android mock-ups](/bounswe/bounswe2017group5/wiki/Mockup-android).  
 * **[Class Diagram](/bounswe/bounswe2017group5/wiki/Class-Diagram) updates**  
   * One serious requirement for the [class diagram](/bounswe/bounswe2017group5/wiki/Class-Diagram) is the existence of a `View` (or similar) class.  
   * We completely ignored this fact in [sequence diagrams](/bounswe/bounswe2017group5/wiki/Sequence-Diagrams) and added an _imaginary_ class called `UI`.  
