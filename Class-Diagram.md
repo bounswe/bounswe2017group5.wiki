@@ -11,5 +11,5 @@
   - Added _changePrivacy(newPriv:boolean)_ method to User.
 - v1.1
   - Added _View_ class to the diagram.
-  - Deleted _show()_ method to Entity.
+  - Deleted _show()_ method from Entity.
 ![Class Diagram](/bounswe/bounswe2017group5/blob/master/images/InterestrClass%20Diagram.png)
