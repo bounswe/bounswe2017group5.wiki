@@ -9,4 +9,7 @@
 - v1.0.3
   - Added _changeProfilePic(newPic:Image)_ method to User.
   - Added _changePrivacy(newPriv:boolean)_ method to User.
-![Class Diagram](/bounswe/bounswe2017group5/blob/master/images/Interestr%20Class%20Diagram%204.png)
+- v1.1
+  - Added _View_ class to the diagram.
+  - Deleted _show()_ method to Entity.
+![Class Diagram](/bounswe/bounswe2017group5/blob/master/images/InterestrClass%20Diagram.png)
