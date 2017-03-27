@@ -1,5 +1,5 @@
 # Sequence Diagrams
-We have created a few sequence diagrams that show the main functionality of our classes. Each of our diagrams is versioned independently, so every diagram has its own changelog. The general changelog will only keep which diagrams were changed.  
+We have created a few sequence diagrams that show the main functionality of our classes. Every diagram has its own changelog. The general changelog will only keep which diagrams were changed.  
   
 Sequence Diagrams must be consistent with the [Class Diagram](/bounswe/bounswe2017group5/wiki/Class-Diagram). To propose any changes on one of the diagrams, one might also require to propose changes to the [Class Diagram](/bounswe/bounswe2017group5/wiki/Class-Diagram) to keep them consistent.
 ### Changelog
