@@ -7,6 +7,7 @@ I do oil painting, ride a bike and listen to classical music.
 
 **Contact Information**
 * E-mail: aycignl@gmail.com
-* Quora: https://www.quora.com/profile/Gonul-Ayci-IG
-* Blog: https://gonulayci.wordpress.com/
+* [LinkedIn](https://www.linkedin.com/in/g%C3%B6n%C3%BCl-ayci-5a548858/)
+* [Quora](https://www.quora.com/profile/Gonul-Ayci-IG)
+* [Blog](https://gonulayci.wordpress.com/)
 
