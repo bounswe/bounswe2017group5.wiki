@@ -4,7 +4,7 @@
 
 **Actor(s)**: Unregistered users <br>
 
-**Preconditions**: Go the website in the browser. <br>
+**Preconditions**: Go to the website in the browser. <br>
 
 **Description**: An unregistered user is only allowed to view some public groups in homepage.In order to use the system with every attributes such that commenting on posts, having a personal news feed, the user wants to register to the system. <br>
 
