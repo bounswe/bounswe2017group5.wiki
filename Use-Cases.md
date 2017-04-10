@@ -89,7 +89,7 @@
 
 **Postconditions:**
 * The new password has to replace the old one immediately.
-* User can login safely with his/her new password.
+* User can log in safely with his/her new password.
 
 # **Use Case #5**:
 
@@ -156,11 +156,10 @@
 **Preconditions**:  User must be logged in. <br>
 
 **Steps**:
-* On the main page, user clicks on "Create More Groups".
-* On the newly opened page, user enters a name and  a description.
-  If the user wants, s/he can invite other registered members to the 
-  group and set an background image, add tags etc.
-* If all parameters are valid, user clicks on "Create Group".If some parameter
+* On the main page, a user clicks on "Create More Groups".
+* On the newly opened page, a user enters a name and a description.
+  If the user wants, s/he can invite other registered members to the group and set a background image, add tags etc.
+* If all parameters are valid, a user clicks on "Create Group".If some parameter
   is not valid the button will be grayed out and the reason will be given in red. 
 
 **Postconditions**:
