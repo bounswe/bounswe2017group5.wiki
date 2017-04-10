@@ -1,3 +1,4 @@
+![Class Diagram](/bounswe/bounswe2017group5/blob/master/images/ClassDiagram.png)
 ## Changelog
 - v1.0
   - Initial Release
@@ -12,4 +13,4 @@
 - v1.1
   - Added _View_ class to the diagram.
   - Deleted _show()_ method from Entity.
-![Class Diagram](/bounswe/bounswe2017group5/blob/master/images/ClassDiagram.png)
+
