@@ -12,6 +12,8 @@ Sequence Diagrams must be consistent with the [Class Diagram](/bounswe/bounswe20
   - Revised diagram: "Delete a content"
 - **v1.3**
   - Revised diagram: "Edit Group"
+- **v1.4**
+  - Revised diagram: "Follow User"
 
 ## Login
 ![Login Diagram](/bounswe/bounswe2017group5/blob/master/images/sequenceDiagrams_all/loginDiagram.png)
@@ -47,5 +49,8 @@ Sequence Diagrams must be consistent with the [Class Diagram](/bounswe/bounswe20
 ![Edit Post](/bounswe/bounswe2017group5/blob/master/images/sequenceDiagrams_all/editContentDiagram.png)
 ## Comment on Post
 ![Comment on Post](/bounswe/bounswe2017group5/blob/master/images/sequenceDiagrams_all/commentOnPostDiagram.png)
+### Changelog
+- **v1.4**  
+  - Complete revision.
 ## Follow a User
-![Follow a User](/bounswe/bounswe2017group5/blob/master/images/sequenceDiagrams_all/followDiagram.png)
+![Follow a User](/bounswe/bounswe2017group5/blob/master/images/sequenceDiagrams_all/followUserDiagram.png)
