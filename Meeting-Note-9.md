@@ -1,11 +1,13 @@
 Date : 06/04/2017 Location&Time : BM B3 @Bogazici University, 3.30 pm
+
 Participants:
-	•	Mahmut Karaca
-	•	Berkay Özerbay
-	•	Gönül Aycı
-	•	Mücahit Çelik
-	•	Murat Karaman
-	•	Ramazan Pala
+	1.	Mahmut Karaca
+	2.	Berkay Özerbay
+	3.	Gönül Aycı
+	4.	Mücahit Çelik
+	5.	Murat Karaman
+	6.	Ramazan Pala
+
 
 Meeting Outline:
 
