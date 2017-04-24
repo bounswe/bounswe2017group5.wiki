@@ -1,6 +1,7 @@
 Date : 06/04/2017 Location&Time : BM B3 @Bogazici University, 3.30 pm
 
 Participants:
+
 	1.	Mahmut Karaca
 	2.	Berkay Özerbay
 	3.	Gönül Aycı
