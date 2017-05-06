@@ -13,8 +13,8 @@
 
 **Meeting Outline**:
 * We talked about Quality Assurance homework.
- * Mahmut gave detailed information about the homework.
- * We decided to assign people who are responsible for which parts.
+  * Mahmut gave detailed information about the homework.
+  * We decided to assign people who are responsible for which parts.
 * We talked about the project name but there is no name of our project yet. 
 
 **Action Items**:
