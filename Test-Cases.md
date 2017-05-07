@@ -74,7 +74,7 @@
 | 7  |User wants to complete the creating group process   |Create button    | The new group has been created and group page is displayed  |       |    |    |
 
 <br> **Postcondition(s):** 
-* Member has created a new group with his/her desired group name description etc.
+* User has created a new group with his/her desired group name description etc.
 
 
 <br> **Test Case ID:** 4
@@ -101,4 +101,4 @@
 
 
 <br> **Postcondition(s):** 
-* Member has shared a new post whic contains a description and media.
+* User has shared a new post whic contains a description and media.
