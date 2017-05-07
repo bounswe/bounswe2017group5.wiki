@@ -47,3 +47,28 @@
 * User has a new password.
 
 
+
+<br> **Test Case ID:** 3
+<br> **Title:** Create Group
+<br> **Description:** Testing if a member can create his/her interest group
+<br> **Related Requirement(s):** 1.1.1.7
+<br> **Designed by:** Murat Karaman
+<br> **Designed date:** 7/5/2017
+<br> **Precondition(s):** User must be logged in
+<br> **Steps**
+
+<br>
+
+| Step |  Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
+| ------------- | ------------- | -------------   | ------------- | -------------      |  ------------- |  ------------- |
+| 1  |User wants to create a new group   |'Create More Groups' button    |Create A group page is displayed   |       |   |    | 
+| 2  |User enters group name   | group name = "karamurat street fight"   |   |       |    |    |
+| 3  |User enters a group description   |group description = "This group is only for real fighters"    |   |       |    |    |
+| 4   |User enters group tags   |group tags = "kavgacı","mevzu"    |   |       |    |    |
+| 5   |User  enters location |location = "Bayrampaşa"    |   |       |    |    |
+| 6  | User adds a photo  | photo   |   |       |    |    |
+| 7  |User wants to complete the creating group process   |Create button    | The new group has been created and group page is displayed  |       |    |    |
+
+<br> **Postcondition(s):** Member has created a new group with his/her desired group name description etc.
+
+
