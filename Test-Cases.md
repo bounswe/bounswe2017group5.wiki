@@ -101,4 +101,29 @@
 
 
 <br> **Postcondition(s):** 
-* User has shared a new post whic contains a description and media.
+* User has shared a new post which contains a description and media.
+
+
+<br> **Test Case ID:** 5
+<br> **Title:** Joining a Group
+<br> **Description:** Testing if a member can join a group
+<br> **Related Requirement(s):** 1.1.1.7.1
+<br> **Designed by:** Murat Karaman
+<br> **Designed date:** 7/5/2017
+<br> **Precondition(s):** 
+* User must be logged in
+
+<br> **Steps**
+
+<br>
+
+| Step |  Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
+| ------------- | ------------- | -------------   | ------------- | -------------      |  ------------- |  ------------- |
+| 1  |User goes to the group |'Group button' = "karamurat street fight"    |"karamurat street fight" page is displayed   |       |   |    | 
+| 2  |User joins the group | 'Join' button   |User joined the group   |       |    |    |
+
+
+
+
+<br> **Postcondition(s):** 
+* User will take notifications from the group
