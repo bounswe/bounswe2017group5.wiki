@@ -14,10 +14,11 @@
 | ------------- | ------------- | -------------   | ------------- | -------------      |  ------------- |  ------------- |
 | 1  |User enters to the website   |URL   |Homepage will be shown   |       |    | 
 | 2  |User will sign up   |'Sign Up Now!' button    |Sign up page will be shown   |       |    |    | 
-| 3  |User will enter his/her e-mail   |e-mail    |   |       |    |    |
-| 4  |User will enter his/her password   |password    |   |       |    |    |
-| 5  |User will sign up   |'Sign Up' button    |A verification mail will be sent to the user's mail   |       |    |    |
-| 6  |User activates the account   |Activation link in the mail    |The account has been activated   |       |    |    |
+| 3  |User will enter his/her username   |username = "murat131"   |   |       |    |    |
+| 4  |User will enter his/her e-mail   |e-mail = "murat0431@gmail.com"    |   |       |    |    |
+| 5  |User will enter his/her password   |password = "karamurat131"    |   |       |    |    |
+| 6  |User will sign up   |'Sign Up' button    |A verification mail will be sent to the user's mail   |       |    |    |
+| 7  |User activates the account   |Activation link in the mail    |The account has been activated   |       |    |    |
 
 <br> **Postcondition(s):**
 * User became a member of the website and has his/her own account.
@@ -38,8 +39,8 @@
 | 1  |User wants to see privacy settings link  |Link in the right corner of the page with his/her name on it   |Pop-up will be displayed   |       |    | 
 | 2  |User wants to see privacy settings   |'Privacy Settings ' button    |Profile Options page will be shown   |       |    |    | 
 | 3  |User will change his/her password  |Change password button    |Change password page is shown   |       |    |    |
-| 4  |User will enter his/her previous password   |previous password    |   |       |    |    |
-| 5  |User will enter his/her new password twice  |new password    |   |       |    |    |
+| 4  |User will enter his/her previous password   |previous password = "karamurat131"    |   |       |    |    |
+| 5  |User will enter his/her new password twice  |new password = "karamurat132"    |   |       |    |    |
 | 6  |User will complete the process   |Change button   |The password has been updated |       |    |    |
 
 <br> **Postcondition(s):**
