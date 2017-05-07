@@ -126,4 +126,4 @@
 
 
 <br> **Postcondition(s):** 
-* User will take notifications from the group
+* User will receive notifications whenever there is a new activity in the interest group.
