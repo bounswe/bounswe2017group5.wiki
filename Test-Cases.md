@@ -21,3 +21,28 @@
 
 <br> **Postcondition(s):**
 * User became a member of the website and has his/her own account.
+
+<br> **Test Case ID:** 2
+<br> **Title:** Changing password
+<br> **Description:** Testing if a member can change his/her own password
+<br> **Related Requirement(s):** 1.1.1.10
+<br> **Designed by:** Murat Karaman
+<br> **Designed date:** 7/5/2017
+<br> **Precondition(s):** User must be logged in and must know his/her previous password
+<br> **Steps**
+
+<br>
+
+| Step |  Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
+| ------------- | ------------- | -------------   | ------------- | -------------      |  ------------- |  ------------- |
+| 1  |User wants to see privacy settings link  |Link in the right corner of the page with his/her name on it   |Pop-up will be displayed   |       |    | 
+| 2  |User wants to see privacy settings   |'Privacy Settings ' button    |Profile Options page will be shown   |       |    |    | 
+| 3  |User will change his/her password  |Change password button    |   |       |    |    |
+| 4  |User will enter his/her previous password   |previous password    |   |       |    |    |
+| 5  |User will enter his/her new password twice  |new password    |   |       |    |    |
+| 6  |User will complete the process   |Change button   |The password has been updated |       |    |    |
+
+<br> **Postcondition(s):**
+* User has a new password.
+
+
