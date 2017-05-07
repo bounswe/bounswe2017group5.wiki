@@ -12,12 +12,12 @@
 
 | Step |  Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
 | ------------- | ------------- | -------------   | ------------- | -------------      |  ------------- |  ------------- |
-| 0  |User enters to the website   |URL   |Homepage will be shown   |       |    | 
-| 1  |User will sign up   |'Sign Up Now!' button    |Sign up page will be shown   |       |    |    | 
-| 2  |User will enter his/her e-mail   |e-mail    |   |       |    |    |
-| 3  |User will enter his/her password   |password    |   |       |    |    |
-| 4  |User will sign up   |'Sign Up' button    |A verification mail will be sent to the user's mail   |       |    |    |
-| 5  |User activates the account   |Activation link in the mail    |The account has been activated   |       |    |    |
+| 1  |User enters to the website   |URL   |Homepage will be shown   |       |    | 
+| 2  |User will sign up   |'Sign Up Now!' button    |Sign up page will be shown   |       |    |    | 
+| 3  |User will enter his/her e-mail   |e-mail    |   |       |    |    |
+| 4  |User will enter his/her password   |password    |   |       |    |    |
+| 5  |User will sign up   |'Sign Up' button    |A verification mail will be sent to the user's mail   |       |    |    |
+| 6  |User activates the account   |Activation link in the mail    |The account has been activated   |       |    |    |
 
 <br> **Postcondition(s):**
 * User became a member of the website and has his/her own account.
