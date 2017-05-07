@@ -5,10 +5,11 @@
 <br> **Related Requirement(s):** 1.1.2.1
 <br> **Designed by:** Murat Karaman
 <br> **Designed date:** 7/5/2017
-<br> **Precondition(s):** User must have a valid e-mail and password
+<br> **Precondition(s):** 
+* User must have a valid e-mail and password
+
 <br> **Steps**
 
-<br>
 
 | Step |  Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
 | ------------- | ------------- | -------------   | ------------- | -------------      |  ------------- |  ------------- |
@@ -29,10 +30,11 @@
 <br> **Related Requirement(s):** 1.1.1.10
 <br> **Designed by:** Murat Karaman
 <br> **Designed date:** 7/5/2017
-<br> **Precondition(s):** User must be logged in and must know his/her previous password
+<br> **Precondition(s):** 
+* User must be logged in and must know his/her previous password
+
 <br> **Steps**
 
-<br>
 
 | Step |  Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
 | ------------- | ------------- | -------------   | ------------- | -------------      |  ------------- |  ------------- |
@@ -54,10 +56,12 @@
 <br> **Related Requirement(s):** 1.1.1.7
 <br> **Designed by:** Murat Karaman
 <br> **Designed date:** 7/5/2017
-<br> **Precondition(s):** User must be logged in
+<br> **Precondition(s):** 
+* User must be logged in
+
 <br> **Steps**
 
-<br>
+
 
 | Step |  Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
 | ------------- | ------------- | -------------   | ------------- | -------------      |  ------------- |  ------------- |
@@ -69,6 +73,32 @@
 | 6  | User adds a photo  | photo   |   |       |    |    |
 | 7  |User wants to complete the creating group process   |Create button    | The new group has been created and group page is displayed  |       |    |    |
 
-<br> **Postcondition(s):** Member has created a new group with his/her desired group name description etc.
+<br> **Postcondition(s):** 
+* Member has created a new group with his/her desired group name description etc.
 
 
+<br> **Test Case ID:** 4
+<br> **Title:** Share a Post
+<br> **Description:** Testing if a member can share a post
+<br> **Related Requirement(s):** 1.1.1.6
+<br> **Designed by:** Murat Karaman
+<br> **Designed date:** 7/5/2017
+<br> **Precondition(s):** 
+* User must be logged in
+
+<br> **Steps**
+
+<br>
+
+| Step |  Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
+| ------------- | ------------- | -------------   | ------------- | -------------      |  ------------- |  ------------- |
+| 1  |User goes to the group |Group button = "karamurat street fight"    |"karamurat street fight" page is displayed   |       |   |    | 
+| 2  |User enters description of the post   | description = "There is a new street fight game is coming.Check the poster!!"   |   |       |    |    |
+| 3  |User wants to add a photo   |Media link below the description |A new window appears where user can select the photo   |       |    |    |
+| 4   |User choses the photo  |local path of the photo |   |       |    |    |
+| 5   |User  wants to share |Share button|The post is shared with other group members   |       |    |    |
+
+
+
+<br> **Postcondition(s):** 
+* Member has shared a new post whic contains a description and media.
