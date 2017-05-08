@@ -132,7 +132,7 @@
 <br> **Designed by:** Gonul AYCI
 <br> **Designed date:** 8/5/2017
 <br> **Precondition(s):** 
-* Guest or registered user is viewing the page and able to see the search bar
+* Registered user is viewing the page and able to see the search bar
 
 <br> **Steps**
 
