@@ -188,3 +188,22 @@
 <br> **Postcondition(s):**
 * The comment will be visible by everyone using the system.
 * The comment will be saved to contributions page of the commenting user.
+
+<br> **Test Case ID:** 9
+<br> **Title:** Log out from the system
+<br> **Description:** A Registered User log out of the system
+<br> **Related Requirement(s):** 1.1.1.11
+<br> **Designed by:** Gonul AYCI
+<br> **Designed date:** 8/5/2017
+<br> **Precondition(s):** 
+* User must be logged in.
+
+<br> **Steps**
+
+| Step |  Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
+| ------------- | ------------- | -------------   | ------------- | -------------      |  ------------- |  ------------- |
+| 1  |Registered User clicks "Logout" at the top of the page | | The system opens a message box which asks the user if he/she really wants to log out for confirmation. |       |    | 
+| 2  |“Yes” button is clicked | "Yes" button | The user logged out successfully and sees log in page |       |    |    | 
+
+<br> **Postcondition(s):**
+* The registered user logged out from the system.
