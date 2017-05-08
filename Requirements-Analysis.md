@@ -42,7 +42,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.11) Members should be able to delete unwanted posts.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.12) Members should be able to add a comment to a post or comment.    
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.13) Members should be able to log out from the system.      
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.14) Members should be able to log in to the system.    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.14) Members should be able to log in to the system.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.14) Members should be able to leave a group.    
 &nbsp;&nbsp;&nbsp;&nbsp;1.1.2) **Non-members**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.2.1) Non-members should be able to register and login to become a member user.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.2.2) Non-members should be able to see only the contents which are set to be public. (see 1.1.1.3).  
