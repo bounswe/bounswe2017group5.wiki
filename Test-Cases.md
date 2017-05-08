@@ -51,7 +51,7 @@
 
 
 <br> **Test Case ID:** 3
-<br> **Title:** Create Group
+<br> **Title:** Create a Group
 <br> **Description:** Testing if a member can create his/her interest group
 <br> **Related Requirement(s):** 1.1.1.7
 <br> **Designed by:** Murat Karaman
@@ -93,9 +93,9 @@
 | Step |  Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
 | ------------- | ------------- | -------------   | ------------- | -------------      |  ------------- |  ------------- |
 | 1  |User goes to the group |Group button = "karamurat street fight"    |"karamurat street fight" page is displayed   |       |   |    | 
-| 2  |User enters description of the post   | description = "There is a new street fight game is coming.Check the poster!!"   |   |       |    |    |
+| 2  |User enters the description of the post   | description = "There is a new street fight game is coming.Check the poster!!"   |   |       |    |    |
 | 3  |User wants to add a photo   |Media link below the description |A new window appears where user can select the photo   |       |    |    |
-| 4   |User choses the photo  |local path of the photo |   |       |    |    |
+| 4   |User chooses the photo  |local path of the photo |   |       |    |    |
 | 5   |User  wants to share |Share button|The post is shared with other group members   |       |    |    |
 
 
@@ -122,8 +122,27 @@
 | 1  |User goes to the group |'Group button' = "karamurat street fight"    |"karamurat street fight" page is displayed   |       |   |    | 
 | 2  |User joins the group | 'Join' button   |User joined the group   |       |    |    |
 
-
-
-
 <br> **Postcondition(s):** 
 * User will receive notifications whenever there is a new activity in the interest group.
+
+<br> **Test Case ID:** 6
+<br> **Title:** Searching
+<br> **Description:** Search for a topic or keyword
+<br> **Related Requirement(s):** 1.1.1.8
+<br> **Designed by:** Gonul AYCI
+<br> **Designed date:** 8/5/2017
+<br> **Precondition(s):** 
+* Guest or registered user is viewing the page and able to see the search bar
+
+<br> **Steps**
+
+| Step |  Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
+| ------------- | ------------- | -------------   | ------------- | -------------      |  ------------- |  ------------- |
+| 1  |User finds and clicks the search bar |  | User will be find a search bar successfully |       |    | 
+| 2  |User types a keyword | keyword: "Metal" | Autocomplete offers group names "Metal", "Metallica", "Heavy Metal" and user names "Metalcocuk", "Metal2222" |       |    |    | 
+| 3  |User chooses one of the relevants and clicks on it| "Metallica" | Loads "Metallica" search results screen (group page) |       |    |    |
+| 4  |User clicks search and views search results |  | Search results are displayed |       |    |    |
+
+
+<br> **Postcondition(s):**
+* User sees a contribution that matches the given searching query.
