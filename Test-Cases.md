@@ -127,12 +127,13 @@
 
 <br> **Test Case ID:** 6
 <br> **Title:** Searching
-<br> **Description:** Search for a topic or keyword
+<br> **Description:** Testing if a member searches for a topic or a keyword
 <br> **Related Requirement(s):** 1.1.1.8
 <br> **Designed by:** Gonul AYCI
 <br> **Designed date:** 8/5/2017
 <br> **Precondition(s):** 
-* Registered user is viewing the page and able to see the search bar
+* User must be logged in.
+* Registered user is viewing the public and private page and able to see the search bar
 
 <br> **Steps**
 
@@ -148,7 +149,7 @@
 
 <br> **Test Case ID:** 7
 <br> **Title:** Delete a post
-<br> **Description:** A Registered User deletes his/her unwanted post(s)
+<br> **Description:** Testing if a member deletes his/her unwanted post(s)
 <br> **Related Requirement(s):** 1.1.1.11
 <br> **Designed by:** Gonul AYCI
 <br> **Designed date:** 8/5/2017
@@ -168,7 +169,7 @@
 
 <br> **Test Case ID:** 8
 <br> **Title:** Add a comment
-<br> **Description:** Adding a comment to a post or a comment
+<br> **Description:** Testing if a member adds a comment to a post or a comment
 <br> **Related Requirement(s):** 1.1.1.12
 <br> **Designed by:** Gonul AYCI
 <br> **Designed date:** 8/5/2017
@@ -190,9 +191,9 @@
 * The comment will be saved to contributions page of the commenting user.
 
 <br> **Test Case ID:** 9
-<br> **Title:** Log out from the system
-<br> **Description:** A Registered User log out of the system
-<br> **Related Requirement(s):** 1.1.1.11
+<br> **Title:** Logout from the system
+<br> **Description:** Testing if a member logout from the system
+<br> **Related Requirement(s):** 1.1.1.13
 <br> **Designed by:** Gonul AYCI
 <br> **Designed date:** 8/5/2017
 <br> **Precondition(s):** 
@@ -207,3 +208,27 @@
 
 <br> **Postcondition(s):**
 * The registered user logged out from the system.
+
+<br> **Test Case ID:** 10
+<br> **Title:** Login to the system
+<br> **Description:** Testing if a member login to the system
+<br> **Related Requirement(s):** 1.1.1.14
+<br> **Designed by:** Gonul AYCI
+<br> **Designed date:** 8/5/2017
+<br> **Precondition(s):** 
+* User must be registered to the system
+
+<br> **Steps**
+
+| Step |  Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
+| ------------- | ------------- | -------------   | ------------- | -------------      |  ------------- |  ------------- |
+| 1  |User registers to the system and enters website | URL | Homepage is displayed |       |    |
+| 2  |User finds and clicks on Login | | User shows Login page and username&password fields are appeared on the page |       |    |    |  
+| 3  |User enters username | username = "gonul" |  |       |    |    | 
+| 4  |User enters password| password = "12345" |  |       |    |    |
+| 5  |User clicks on Login button |  "Login" button | The user logged in successfully and sees the recommended page|       |    |    |
+
+<br> **Postcondition(s):**
+* The user logs in successfully to the system.
+* The user shows recommended pages, post, and so on.
+* The user creates/searches/joins a group, changes his/her account settings.
