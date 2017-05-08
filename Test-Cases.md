@@ -181,7 +181,7 @@
 | ------------- | ------------- | -------------   | ------------- | -------------      |  ------------- |  ------------- |
 | 1  |User goes to the page where the topic/comment he/she wants to comment on | "Metal" page | Page of the topic/comment is shown |       |    |
 | 2  |User finds the post/comment | "Can someone help me about buying a new guitar?" | Text of post is shown |       |    |    |  
-| 3  |User clicks the reply button | "Reply" button |A text box appears |       |    |    | 
+| 3  |User clicks on the reply button | "Reply" button |A text box appears |       |    |    | 
 | 4  |User writes the comment on the text box| "Do you have any feature that you prefer specifically on guitar? "  | Loads the comment |       |    |    |
 | 5  |User saves the comment he/she made | "Save" button | Comment is saved and displayed on post |       |    |    |
 
@@ -203,7 +203,7 @@
 | Step |  Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
 | ------------- | ------------- | -------------   | ------------- | -------------      |  ------------- |  ------------- |
 | 1  |Registered User clicks "Logout" at the top of the page | | The system opens a message box which asks the user if he/she really wants to log out for confirmation. |       |    | 
-| 2  |“Yes” button is clicked | "Yes" button | The user logged out successfully and sees log in page |       |    |    | 
+| 2  |User clicks on the Yes button | "Yes" button | The user logged out successfully and sees log in page |       |    |    | 
 
 <br> **Postcondition(s):**
 * The registered user logged out from the system.
