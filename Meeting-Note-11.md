@@ -25,7 +25,7 @@
 * Assignment - Part 1:
   * Subject: Preparing Test Cases
   * Due Date: 10 am, 09/05/2017
-  * Assigned to: Gönül, Murat
+  * Assigned to: Gönül, Murat, Enes
 * Assignment - Part 2: 
   * Subject: Initial study for Unit tests and to assign the tasks to group members 
   * Due Date: 12 pm, 06/05/2017
@@ -33,4 +33,4 @@
 * Assignment - Part 2: 
   * Subject: Unit tests
   * Due Date: 10 am, 09/05/2017
-  * Assigned to: Everyone except Gönül, Murat
+  * Assigned to: Everyone except Gönül, Murat, Enes
