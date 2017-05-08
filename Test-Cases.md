@@ -140,9 +140,8 @@
 | ------------- | ------------- | -------------   | ------------- | -------------      |  ------------- |  ------------- |
 | 1  |User finds and clicks the search bar |  | User will be find a search bar successfully |       |    | 
 | 2  |User types a keyword | keyword: "Metal" | Autocomplete offers group names "Metal", "Metallica", "Heavy Metal" and user names "Metalcocuk", "Metal2222" |       |    |    | 
-| 3  |User chooses one of the relevants and clicks on it| "Metallica" | Loads "Metallica" search results screen (group page) |       |    |    |
+| 3  |User chooses one of the relevants and clicks on it| "Metal" | Loads "Metal" search results screen (group page) |       |    |    |
 | 4  |User clicks search and views search results |  | Search results are displayed |       |    |    |
-
 
 <br> **Postcondition(s):**
 * User sees a contribution that matches the given searching query.
@@ -166,3 +165,26 @@
 
 <br> **Postcondition(s):**
 * The post will be removed from the group page and post list of the user who created it.
+
+<br> **Test Case ID:** 8
+<br> **Title:** Add a comment
+<br> **Description:** Adding a comment to a post or a comment
+<br> **Related Requirement(s):** 1.1.1.12
+<br> **Designed by:** Gonul AYCI
+<br> **Designed date:** 8/5/2017
+<br> **Precondition(s):** 
+* User must be logged in.
+
+<br> **Steps**
+
+| Step |  Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
+| ------------- | ------------- | -------------   | ------------- | -------------      |  ------------- |  ------------- |
+| 1  |User goes to the page where the topic/comment he/she wants to comment on | "Metal" page | Page of the topic/comment is shown |       |    |
+| 2  |User finds the post/comment | "Can someone help me about buying a new guitar?" | Text of post is shown |       |    |    |  
+| 3  |User clicks the reply button | "Reply" button |A text box appears |       |    |    | 
+| 4  |User writes the comment on the text box| "Do you have any feature that you prefer specifically on guitar? "  | Loads the comment |       |    |    |
+| 5  |User saves the comment he/she made | "Save" button | Comment is saved and displayed on post |       |    |    |
+
+<br> **Postcondition(s):**
+* The comment will be visible by everyone using the system.
+* The comment will be saved to contributions page of the commenting user.
