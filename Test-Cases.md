@@ -256,3 +256,25 @@
 
 <br> **Postcondition(s):** 
 * User will not receive any notification from the group, anymore.
+
+
+<br> **Test Case ID:** 12
+<br> **Title:** Change Privacy Option of a Post
+<br> **Description:** Testing if a member changes privacy options of his/her post to public/private.
+<br> **Related Requirement(s):** 1.1.1.4
+<br> **Designed by:** Yaşar Fatih Enes Yalçın
+<br> **Designed date:** 8/5/2017
+<br> **Precondition(s):** 
+* User must be logged in.
+* User should be in the page where he/she created the post.
+
+<br> **Steps**
+
+| Step |  Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
+| ------------- | ------------- | -------------   | ------------- | -------------      |  ------------- |  ------------- |
+| 1  |Registered User finds "Change Privacy" button at the top of his/her post. | URL | The system opens a message box which asks the user what to change. |       |    | 
+| 2  |“Public” section is clicked | "Public"/"Group Private" option buttons | User can change from "Group Private" to "Public". |       |    |    | 
+| 3  |“Done” button is clicked | "Done" button | The post can be seen by anyone. |       |    |    | 
+
+<br> **Postcondition(s):**
+* The post will be public and anyone can see the post, whether a member or not.
