@@ -232,3 +232,27 @@
 * The user logs in successfully to the system.
 * The user shows recommended pages, post, and so on.
 * The user creates/searches/joins a group, changes his/her account settings.
+
+
+
+<br> **Test Case ID:** 11
+<br> **Title:** Leaving a Group
+<br> **Description:** Testing if a member can leave a group
+<br> **Related Requirement(s):** 1.1.1.15
+<br> **Designed by:** Yaşar Fatih Enes Yalçın
+<br> **Designed date:** 8/5/2017
+<br> **Precondition(s):** 
+* User must be logged in
+* User must be the member of the group
+
+<br> **Steps**
+
+<br>
+
+| Step |  Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
+| ------------- | ------------- | -------------   | ------------- | -------------      |  ------------- |  ------------- |
+| 1  |User goes to the group |'Group button' = "Leavers are Believers"    |"Leavers are Believers" group page is displayed   |       |   |    | 
+| 2  |User leaves the group | 'Leave' button   |User leaved the group   |       |    |    |
+
+<br> **Postcondition(s):** 
+* User will not receive any notification from the group, anymore.
