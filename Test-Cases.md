@@ -146,3 +146,23 @@
 
 <br> **Postcondition(s):**
 * User sees a contribution that matches the given searching query.
+
+<br> **Test Case ID:** 7
+<br> **Title:** Delete a post
+<br> **Description:** A Registered User deletes his/her unwanted post(s)
+<br> **Related Requirement(s):** 1.1.1.11
+<br> **Designed by:** Gonul AYCI
+<br> **Designed date:** 8/5/2017
+<br> **Precondition(s):** 
+* User must be logged in.
+* User should be in the page where he/she created the post.
+
+<br> **Steps**
+
+| Step |  Test Steps | Test Data | Expected Result | Actual Result | Status (Pass/Fail) | Notes |
+| ------------- | ------------- | -------------   | ------------- | -------------      |  ------------- |  ------------- |
+| 1  |Registered User finds the delete button at the top of his/her post. | URL | The system opens a message box which asks the user if he/she really wants to delete for confirmation. |       |    | 
+| 2  |“Yes” button is clicked | "Yes" button | The post is removed from the related topic page and the user profile page. |       |    |    | 
+
+<br> **Postcondition(s):**
+* The post will be removed from the group page and post list of the user who created it.
