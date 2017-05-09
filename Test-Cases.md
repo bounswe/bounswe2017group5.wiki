@@ -1,4 +1,3 @@
-## **This page is currently a draft. We will improve it soon.**
 <br> **Test Case ID:** 1
 <br> **Title:** Registration
 <br> **Description:** Testing if a non-member can sign up to the system
