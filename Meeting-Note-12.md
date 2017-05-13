@@ -19,7 +19,7 @@
 **Action Items**:
 * Implementation:
   * Subject: To run the project, and fix bugs. 
-  * Due Date: 10 pm, 15/05/2017
+  * Due Date: 10 am, 15/05/2017
   * Assigned to: Everyone
 * Deployment:
   * Subject: To deploy our project
