@@ -1,4 +1,4 @@
- **This is our last group meeting for CmpE 352 course. Thank you for every members of group 5's efforts.👏🏼** <br>
+ **This is our last group meeting for CmpE 352 course. Thank you for every member of group 5's efforts.👏🏼** <br>
  **Date** : 11/05/2017 <br>
  **Location&Time** : BM Lounge [@Bogazici University](http://www.boun.edu.tr/en_US), 3.30 pm
 
