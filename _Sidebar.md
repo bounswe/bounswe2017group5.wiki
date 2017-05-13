@@ -40,5 +40,5 @@ ___
 * [Meeting 8 - 30.03.2017](https://github.com/bounswe/bounswe2017group5/wiki/Meeting-8---30.03.2017)
 * [Meeting 9 - 06.04.2017 ](https://github.com/bounswe/bounswe2017group5/wiki/Meeting-Note-9)
 * [Meeting 11 - 04.05.2017 ](https://github.com/bounswe/bounswe2017group5/wiki/Meeting-Note-11)
-* [Meeting 11 - 04.05.2017 ](https://github.com/bounswe/bounswe2017group5/wiki/Meeting-Note-12)
+* [Meeting 12 - 11.05.2017 ](https://github.com/bounswe/bounswe2017group5/wiki/Meeting-Note-12)
 
