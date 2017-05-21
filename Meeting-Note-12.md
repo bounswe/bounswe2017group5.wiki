@@ -25,3 +25,7 @@
   * Subject: To deploy our project
   * Due Date: 10 am, 16/05/2017
   * Assigned to: Mahmut, Gönül
+* Documentation:
+  * Subject: To prepare API documentation of our project
+  * Due Date: 11.55 pm, 16/05/2017
+  * Assigned to: Mahmut, Gönül
