@@ -1,3 +1,4 @@
+# Test Case #1
 <br> **Test Case ID:** 1
 <br> **Title:** Registration
 <br> **Description:** Testing if a non-member can sign up to the system
@@ -23,6 +24,7 @@
 <br> **Postcondition(s):**
 * User became a member of the website and has his/her own account.
 
+# Test Case #2
 <br> **Test Case ID:** 2
 <br> **Title:** Changing password
 <br> **Description:** Testing if a member can change his/her own password
@@ -48,7 +50,7 @@
 * User has a new password.
 
 
-
+# Test Case #3
 <br> **Test Case ID:** 3
 <br> **Title:** Create a Group
 <br> **Description:** Testing if a member can create his/her interest group
@@ -75,7 +77,7 @@
 <br> **Postcondition(s):** 
 * User has created a new group with his/her desired group name description etc.
 
-
+# Test Case #4
 <br> **Test Case ID:** 4
 <br> **Title:** Share a Post
 <br> **Description:** Testing if a member can share a post
@@ -102,7 +104,7 @@
 <br> **Postcondition(s):** 
 * User has shared a new post which contains a description and media.
 
-
+# Test Case #5
 <br> **Test Case ID:** 5
 <br> **Title:** Joining a Group
 <br> **Description:** Testing if a member can join a group
@@ -124,6 +126,7 @@
 <br> **Postcondition(s):** 
 * User will receive notifications whenever there is a new activity in the interest group.
 
+# Test Case #6
 <br> **Test Case ID:** 6
 <br> **Title:** Searching
 <br> **Description:** Testing if a member searches for a topic or a keyword
@@ -146,6 +149,7 @@
 <br> **Postcondition(s):**
 * User sees a contribution that matches the given searching query.
 
+# Test Case #7
 <br> **Test Case ID:** 7
 <br> **Title:** Delete a post
 <br> **Description:** Testing if a member deletes his/her unwanted post(s)
@@ -166,6 +170,7 @@
 <br> **Postcondition(s):**
 * The post will be removed from the group page and post list of the user who created it.
 
+# Test Case #8
 <br> **Test Case ID:** 8
 <br> **Title:** Add a comment
 <br> **Description:** Testing if a member adds a comment to a post or a comment
@@ -189,6 +194,7 @@
 * The comment will be visible by everyone using the system.
 * The comment will be saved to contributions page of the commenting user.
 
+# Test Case #9
 <br> **Test Case ID:** 9
 <br> **Title:** Logout from the system
 <br> **Description:** Testing if a member logout from the system
@@ -208,6 +214,7 @@
 <br> **Postcondition(s):**
 * The registered user logged out from the system.
 
+# Test Case #10
 <br> **Test Case ID:** 10
 <br> **Title:** Login to the system
 <br> **Description:** Testing if a member login to the system
@@ -233,7 +240,7 @@
 * The user creates/searches/joins a group, changes his/her account settings.
 
 
-
+# Test Case #11
 <br> **Test Case ID:** 11
 <br> **Title:** Leaving a Group
 <br> **Description:** Testing if a member can leave a group
@@ -256,7 +263,7 @@
 <br> **Postcondition(s):** 
 * User will not receive any notification from the group, anymore.
 
-
+# Test Case #12
 <br> **Test Case ID:** 12
 <br> **Title:** Change Privacy Option of a Post
 <br> **Description:** Testing if a member changes privacy options of his/her post to public/private.
