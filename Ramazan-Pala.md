@@ -1,6 +1,6 @@
-#RAMAZAN PALA
+# RAMAZAN PALA
 Just another undergraduate at Boğaziçi University.
 
-##CONTACT INFORMATION
+## CONTACT INFORMATION
 
 * E-mail: pala.ramazan95@gmail.com  
