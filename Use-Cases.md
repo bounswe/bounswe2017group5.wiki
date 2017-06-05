@@ -6,11 +6,11 @@
 
 **Preconditions**: Go to the website in the browser. <br>
 
-**Description**: An unregistered user is only allowed to view some public groups in homepage.In order to use the system with every attributes such that commenting on posts, having a personal news feed, the user wants to register to the system. <br>
+**Description**: An unregistered user is only allowed to view some public groups in homepage. In order to use the system with every attributes such that commenting on posts, having a personal news feed, the user wants to register to the system. <br>
 
 **Steps**:
 * User will click to register button.
-* Select an e-mail address and password. There should not be another account with this address and the password must be 8-32 char long. Password must contain at least one uppercase letter and a special character. The registration conditions.
+* Select an e-mail address and password. There should not be another account with this address and the password must be 8-32 characters long. Password must contain at least one uppercase letter and a special character.
 * Receives confirmation e-mail.
 * Clicks on the confirmation link.
 * Account will be created.
@@ -97,9 +97,9 @@
 
 **Actor(s)**: Registered and Unregistered User <br>
 
-**Goal**: Search topic that you want to join. <br>
+**Goal**: Search a topic that a user want to observe <br>
 
-**Preconditions**: Both registered and unregistered users can search. <br>
+**Preconditions**: Go to the website in the browser. <br>
 
 **Steps**:
 * User clicks on the search button and write keyword.
@@ -124,7 +124,7 @@
 * Moderator take away this kind of user’s power and ban it.
 
 **Postconditions**:
-* There is no ill-behavior user in the system after blocking.
+* Ill-behavior user deleted from the system after blocking.
 
 # **Use Case #7**:
 
