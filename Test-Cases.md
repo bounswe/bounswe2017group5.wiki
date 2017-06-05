@@ -153,7 +153,7 @@
 <br> **Test Case ID:** 7
 <br> **Title:** Delete a post
 <br> **Description:** Testing if a member deletes his/her unwanted post(s)
-<br> **Related Requirement(s):** 1.1.1.11
+<br> **Related Requirement(s):** 1.1.1.14
 <br> **Designed by:** Gonul AYCI
 <br> **Designed date:** 8/5/2017
 <br> **Precondition(s):** 
@@ -174,7 +174,7 @@
 <br> **Test Case ID:** 8
 <br> **Title:** Add a comment
 <br> **Description:** Testing if a member adds a comment to a post or a comment
-<br> **Related Requirement(s):** 1.1.1.12
+<br> **Related Requirement(s):** 1.1.1.15
 <br> **Designed by:** Gonul AYCI
 <br> **Designed date:** 8/5/2017
 <br> **Precondition(s):** 
@@ -198,7 +198,7 @@
 <br> **Test Case ID:** 9
 <br> **Title:** Logout from the system
 <br> **Description:** Testing if a member logout from the system
-<br> **Related Requirement(s):** 1.1.1.13
+<br> **Related Requirement(s):** 1.1.1.11
 <br> **Designed by:** Gonul AYCI
 <br> **Designed date:** 8/5/2017
 <br> **Precondition(s):** 
@@ -218,7 +218,7 @@
 <br> **Test Case ID:** 10
 <br> **Title:** Login to the system
 <br> **Description:** Testing if a member login to the system
-<br> **Related Requirement(s):** 1.1.1.14
+<br> **Related Requirement(s):** 1.1.1.12
 <br> **Designed by:** Gonul AYCI
 <br> **Designed date:** 8/5/2017
 <br> **Precondition(s):** 
