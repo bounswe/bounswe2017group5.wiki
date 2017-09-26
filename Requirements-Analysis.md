@@ -1,74 +1,138 @@
-### Glossary
+# Glossary
 
-* **System:** Software that can be used through the web or mobile applications. 
-* **Member:** The user who registered into the system with his/her password and e-mail.
-* **Non-member:** The user who use the system without log in.
-* **Post:** A comment, picture or other media that is posted on the user’s profile page.
-* **User-Friendly:** Software interface that is compatible with its user's ability to use it easily and successfully.
-* **Encryption:** The process of encoding passwords in such a way that only authorized parties can access it.
-* **Database:** An organized collection of data.
-* **Password:** A sequence of characters used for user authentication to access their account.
-* **Follower:** Person who subscribe to someones' content so he/she can receive them.
-* **News Feed:** List of newly published content on a website or application.
-* **Interest Group:** Group of people who wants to share contents and talk about a specific interest.
-* **Ill-behaving user:** User who use the system in an undesired way, annoy other users and share inappropriate contents.  
-* **Moderator:** Person who manages an interest group and takes care of problems occurred in that group.
-* **Pop-up Ads:** A form of online advertising that is intended to attract web traffic or capture email addresses.
-* **Registration Process:** Process for non-members including filling the e-mail box, choosing a password and clicking the verification mail that has been sent to non-member's e-mail.
-* **Third Parties:** An entity that is involved in some way in a system that is primarily between two other entities.
-* **Verification Mail:** An e-mail that is sent to non-members' e-mail address during the registration process.
+**Community:** A number of people who share some goals, yet they have individual interests, talents, characteristics.
+
+**System:** The whole of web and android platform on which the community interacts.
+
+**Guest:** A person who is not a member of the community but a visitor.
+
+**User:** A person who has an account on the community.
+
+**Admin:** A person who is responsible for the sustainability of the system.
+
+**Moderator:** A person who is responsible for the moderation of a group.
+
+**Group:** A number of people who shares the same interest.
+
+**Group member:** A person who is a member of a group.
+
+**Event:** Something that occurs in a certain place and in a specific time interval.
+
+**Username:** A unique sequence of characters used to identify a user and allow access to the system.
+
+**Password:** A secret sequence of characters used by users to prove their right to enter the system.
+
+**Database:** An organized collection of data.
+
+**Interface:** The visual part of the system.
+
+**Profile:** A number of specific information about a user.
+
+**Tag:** A descriptive word or phrase applied to an item.
+
+**Item:** An article, an image or basically anything a user shares on the platform. <!-- review-->
+
+**Annotation:** Explanatory content attached to an item.
+
+**Creator:** A person who creates an item or a group.
+
+# Requirements
+
+## 1. Functional Requirements
+
+### 1.1 User Requirements
+
+#### 1.1.1 General User Requirements
+  - **1.1.1.1 Sign up**
+    - **1.1.1.1.1** Users shall sign up by providing a unique username, email address and password to the system.
+      - **1.1.1.1.1.1** Users shall verify their e-mail by following the steps in the confirmation e-mail sent by the system.
+      - **1.1.1.1.1.2** Password shall be at least 8 characters.
+  - **1.1.1.2 Login**
+    - **1.1.2.1.1** Users shall enter their username and password to login to the system.
+  - **1.1.1.3 Profile**
+    - **1.1.1.3.1** Users shall have a profile that includes their information, interests etc.
+    - **1.1.1.3.2** Users should be able to edit their profiles.
+    - **1.1.1.3.3** Users should describe what information is visible to others.
+  - **1.1.1.4 Contribution**
+    - **1.1.1.4.1** Users should be able to create items such as videos, pictures, events, documents etc.
+      - **1.1.1.4.1.1** Creators of items should be able to set privacy options. 
+    - **1.1.1.4.2** Users should be able to create interest-specific groups.
+      - **1.1.1.4.2.1** Creators of groups should be able to set privacy options.
+    - **1.1.1.4.3** Users should be able to subscribe items.
+    - **1.1.1.4.4** Users should be able to comment about items.
+    - **1.1.1.4.5** Users should be able to join interest-specific groups. <!-- add privacy-->
+    - **1.1.1.4.6** Users should be able to follow other users with their permission.
+  - **1.1.1.5 Tagging**
+    - **1.1.1.5.1** Users shall be able to tag their items.
+      - **1.1.1.5.1.1** Users shall be able to use an already existing tag or can create a new tag.
+      - **1.1.1.5.1.2** Users shall be able to add a tag to an existing item if it is permitted. 
+  - **1.1.1.6 Ill Behavior**
+    - **1.1.6.1** Users shall be able to report ill-behaving users.
+  - **1.1.1.7 Search**
+    - **1.1.1.7.1** Users shall be able to make a basic search.
+    - **1.1.1.7.2** Users shall be able to make an advanced search.
+      - **1.1.1.7.2.1** Users shall be able to make a search by group, tag, user, event, keyword and time interval.
+
+#### 1.1.2 Guest Requirements
+  - **1.1.2.1** Guests users shall be able to view public items and groups.
+  - **1.1.2.2** Guests users shall be able to search public items and groups.
+
+#### 1.1.3 Moderator Requirements
+  - **1.1.3.1** Moderators shall be able to warn ill-behaving users in their group.
+  - **1.1.3.2** Moderators shall be able to remove (ban) ill-behaving users from their group - if the ill behavior persists.
+  - **1.1.3.3** Creator of a group shall be the moderator of that group.
+  - **1.1.3.4** Moderators shall be able to add other moderators to their group.
+  - **1.1.3.5** Moderators shall be able to add tags to their group.
+  - **1.1.3.6** Moderators shall be able to add users to their group.
 
 
-### Requirements
+### 1.2 System Requirements
+  - **1.2.1 User Interface**
+    - **1.2.1.1** The system should use some icons to demonstrate the privacy options for members who create interest-specific groups and content.
+    - **1.2.1.2** The system should use random colors for tags to express the contents.
+    - **1.2.1.3** The system shall have a diagram that shows the most popular topics in the interest-specific groups.
+  - **1.2.2 Search** 
+    - **1.2.2.1** Users should be able to search tags, other users, groups, and events.
+  - **1.2.3 Content**
+    - **1.2.3.1** Users shall be able to freely create an item.
+    - **1.2.3.2** Users shall be able to mark the item as disturbing and inappropriate, and if it is, admins shall be able to delete the inappropriate content.
+  - **1.2.4 Recommendation**
+    - **1.2.4.1** The system should give recommendations about related content and persons of interest to the user.
+      - **1.2.4.1.1** These recommendations should be based on the tags.
+    - **1.2.4.2** The system shall retain the history so that previously active users can be located and their information can be used to recommend content to the currently active users.
 
-1) **Functional Requirements**  
-&nbsp;&nbsp;1.1) **User-side Requirements**  
-&nbsp;&nbsp;&nbsp;&nbsp;1.1.1) **Members**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.1) Members shall be able to create items of interest in the forms of video, text, and image..  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.1.1) Members shall be able to interact with these items of interest and contribute their own materials to the subject at hand.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.2) Members shall be able to choose the areas that they’re interested in.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.3) Members shall be able to browse the news feed that is created for themselves. (see 1.2.2)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.4) Members should be able to set privacy options for the content they have created. They should be able to hide their content from non-members or from some other members in the community.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.5) Members should be able to choose the other members that are mentioned in “1.1.1.4”.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.6) Members should be able to create text, image or video content. The content created by members will be named “post”s in this document.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.7) Members should be able to create interest groups.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.7.1) Members can subscribe to interest groups to receive notifications whenever there is a new activity.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.7.2) Members shall be able to invite others to join groups.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.7.3) Members should be able to see members of an interest group.    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.8) Members should be able to search through contents.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.9) Members should be able to report ill behaviour or abusive usage.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.10) Members shall be able to change their passwords whenever they want. They shall also be able to reset their passwords through some security measures in case they forget it.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.11) Members should be able to log out from the system.      
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.12) Members should be able to log in to the system.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.13) Members should be able to leave a group.    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.14) Members should be able to delete his/her(own) unwanted post.    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1.15) Members should be able to add a comment on a post.    
-&nbsp;&nbsp;&nbsp;&nbsp;1.1.2) **Non-members**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.2.1) Non-members should be able to register and login to become a member user.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.2.2) Non-members should be able to see only the contents which are set to be public. (see 1.1.1.4).  
-&nbsp;&nbsp;&nbsp;&nbsp;1.1.3) **Moderators**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.3.1) Moderators should be able to see the abuse reports.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.3.2) Moderators should be able to ban ill-behaving users.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.3.3) Moderators should be able to remove unwanted posts.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.2) **Application-side Requirements**  
-&nbsp;&nbsp;&nbsp;&nbsp; 1.2.1) The application might suggest interest groups to members.  
-&nbsp;&nbsp;&nbsp;&nbsp; 1.2.2) The application should create a “news feed” that will include content that has matching tags with user’s interests.  
-&nbsp;&nbsp;&nbsp;&nbsp; 1.2.3) A more user-friendly and easy-to-learn rather than a complex and complicated-looking design should be preferred, so more people will be able to use the system effectively.  
-&nbsp;&nbsp;1.2.4) **Content Specific Requirements**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.2.4.1) Every content created by users should have a comments section.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.2.4.2) Contents should not contain any unwanted content.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.2.4.3) Contents which contain links to non-secure sites should be removed or banned before becoming readable by other members.  
-2) **Non-functional Requirements**  
-&nbsp;&nbsp;2.1) **Availability**  
-&nbsp;&nbsp;&nbsp;&nbsp;2.1.1) Web application should be compatible with popular web browsers such as Google Chrome, Mozilla Firefox, and Opera.  
-&nbsp;&nbsp;&nbsp;&nbsp;2.1.2) Application default language should be English.  
-&nbsp;&nbsp;&nbsp;&nbsp;2.1.3) In the next term, the application for IoS and Android should be published.  
-&nbsp;&nbsp;2.2) **Security**  
-&nbsp;&nbsp;&nbsp;&nbsp;2.2.1) System should not share private user information such as email and password with third parties.  
-&nbsp;&nbsp;&nbsp;&nbsp;2.2.2) System shall encrypt all passwords and then store them in the database.  
-&nbsp;&nbsp;&nbsp;&nbsp;2.2.3) System shall send a verification mail to users just after their registration process.  
-&nbsp;&nbsp;2.3) **Reliability**  
-&nbsp;&nbsp;&nbsp;&nbsp;2.3.1) The system should recover itself at most in an hour in the case of failure.  
-&nbsp;&nbsp;&nbsp;&nbsp;2.3.2) The system should not be accept&nbsp;&nbsp;pop-up ads, even banner-ads.  
-&nbsp;&nbsp;2.4) **Annotations**  
-&nbsp;&nbsp;&nbsp;&nbsp;2.4.1)Content should be able to be annotated using W3C web annotation protocol.  
+  - **1.2.5 Tag Mapping Requirements**
+    - **1.2.5.1** The system shall be able to allow the user to add semantic tags for community items.
+    - **1.2.5.2** The system shall be able to make searches and recommendations by finding semantically-related tags.
+    - **1.2.5.3** The system should be able to display the most popular tags of the day, of the week, and of the year.
+    - **1.2.5.4** The system should be able to show the community items with similar tags in a special page when a tag clicking occurs. When the user clicks the tag of a group, the system shall list all groups which have similar tags. When the user clicks the tag of content, the system shall list all contents which have similar tags.
+    - **1.2.5.5** The system shall be able to store the tag history of the user which contains both tags added by the user and tags followed by the user to make recommendations to the user.
+    - **1.2.5.6** The system shall be able to store the tags of the community items.
+
+## 2. Non-functional Requirements
+
+### 2.1 Security and Reliability
+  - **2.1.2** The system shall encrypt any sensitive data before storing. <!-- review: add the specific encryption method -->
+  - **2.1.3** The system should backup all data on the first day of every month, and store the backups in a different place.
+  - **2.1.4** The system shall block an excessive amount of access requests made in a short amount of time.
+
+### 2.2 Performance
+  - **2.2.1** The system should be able to handle at most 1000 active users at any time without crashing.
+
+### 2.3 Availability
+  - **2.3.1** The system shall be provided and be accessible in web and android platforms.
+  - **2.3.2** The system should be available and work properly in all web browsers.
+  - **2.3.3** The system should be accessible at all times except the maintenance periods.
+  - **2.3.4** If the system crashes down, it should be reachable back again in 48 hours.
+  - **2.3.5** The system language should be English.
+
+### 2.4 Database
+  - **2.4.1** The system shall store all the data in a database.
+  - **2.4.2** The database system shall have administrators.
+  - **2.4.3** Database tables should be consistent and simple.
+
+### 2.5 Annotations
+  - **2.5.1** The W3C Web Annotation Data Model shall be used to annotate items.
+  - **2.5.2** The annotations should be stored and retrieved in accordance with the Web Annotation Protocol.
+  - **2.5.3** The annotations should be tested to assure validity.
+  - **2.5.4** A web browser plugin - specifically, a Firefox plugin - that enables users to create and visualize annotations for items should be provided.
