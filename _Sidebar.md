@@ -1,15 +1,15 @@
 ## [Home](/bounswe/bounswe2017group5/wiki)
 ### Group Members
 ___
-1. [Gonul AYCI ](/bounswe/bounswe2017group5/wiki/aycignl)
+1. [Hatice Esra Aydemir (Communicator)](https://github.com/bounswe/bounswe2017group5/wiki/Hatice-Esra-Aydemir)
 2. [Irem ULUTAS](/bounswe/bounswe2017group5/wiki/Irem-Ulutas)
 3. [Mahmut KARACA](/bounswe/bounswe2017group5/wiki/Mahmut-Karaca)
-4. [Egemen KAPLAN](/bounswe/bounswe2017group5/wiki/Egemen-Kaplan)
+4. [Samed Düzçay](#)
 5. [Yasar Fatih Enes YALCIN](/bounswe/bounswe2017group5/wiki/Yaşar-Fatih-Enes-Yalçın)
-6. [Berkay OZERBAY](/bounswe/bounswe2017group5/wiki/Berkay-Özerbay)
+6. [Mehmet Utkan Gezer](#)
 7. [Ilkay Ramazan PALA](/bounswe/bounswe2017group5/wiki/Morgazipa)  
 8. [Murat KARAMAN](/bounswe/bounswe2017group5/wiki/Murat-Karaman)
-9. [Mucahit Mehmet Celik](/bounswe/bounswe2017group5/wiki/Mccelik)
+9. [Orbay Altuntoprak](#)
 
 ### Project
 ___
@@ -41,4 +41,5 @@ ___
 * [Meeting 9 - 06.04.2017 ](https://github.com/bounswe/bounswe2017group5/wiki/Meeting-Note-9)
 * [Meeting 11 - 04.05.2017 ](https://github.com/bounswe/bounswe2017group5/wiki/Meeting-Note-11)
 * [Meeting 12 - 11.05.2017 ](https://github.com/bounswe/bounswe2017group5/wiki/Meeting-Note-12)
+* [Meeting 13 - 26.09.2017](https://github.com/bounswe/bounswe2017group5/wiki/Meeting-13---26.09.2017)
 
