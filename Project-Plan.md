@@ -28,4 +28,4 @@ Here is the list of milestones for the project.
   - On: 28/12/2017
   - All Android modules
 ## The Gantt Chart
-![Gantt Chart](https://github.com/bounswe/bounswe2017group5/blob/master/images/projectPlan.png)
+![Gantt Chart](https://github.com/bounswe/bounswe2017group5/blob/master/images/projectPlan1.png)
