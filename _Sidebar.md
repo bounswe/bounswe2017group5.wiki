@@ -4,7 +4,7 @@ ___
 1. [Hatice Esra Aydemir (Communicator)](https://github.com/bounswe/bounswe2017group5/wiki/Hatice-Esra-Aydemir)
 2. [Irem ULUTAS](/bounswe/bounswe2017group5/wiki/Irem-Ulutas)
 3. [Mahmut KARACA](/bounswe/bounswe2017group5/wiki/Mahmut-Karaca)
-4. [Samed Düzçay](#)
+4. [Samed Düzçay](https://github.com/bounswe/bounswe2017group5/wiki/Samed-D%C3%BCz%C3%A7ay)
 5. [Yasar Fatih Enes YALCIN](/bounswe/bounswe2017group5/wiki/Yaşar-Fatih-Enes-Yalçın)
 6. [Mehmet Utkan Gezer](#)
 7. [Ilkay Ramazan PALA](/bounswe/bounswe2017group5/wiki/Morgazipa)  
