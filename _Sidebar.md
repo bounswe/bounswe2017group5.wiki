@@ -6,7 +6,7 @@ ___
 3. [Mahmut KARACA](/bounswe/bounswe2017group5/wiki/Mahmut-Karaca)
 4. [Samed Düzçay](https://github.com/bounswe/bounswe2017group5/wiki/Samed-D%C3%BCz%C3%A7ay)
 5. [Yasar Fatih Enes YALCIN](/bounswe/bounswe2017group5/wiki/Yaşar-Fatih-Enes-Yalçın)
-6. [Mehmet Utkan Gezer](../Mehmet-Utkan-Gezer)
+6. [Mehmet Utkan Gezer](Mehmet-Utkan-Gezer)
 7. [Ilkay Ramazan PALA](/bounswe/bounswe2017group5/wiki/Morgazipa)  
 8. [Murat KARAMAN](/bounswe/bounswe2017group5/wiki/Murat-Karaman)
 9. [Orbay Altuntoprak](#)
