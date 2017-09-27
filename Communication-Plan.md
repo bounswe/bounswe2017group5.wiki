@@ -1,8 +1,9 @@
 # Definitions
 
-- **Team members:** Every person in the project development team.  
-- **Any team member:** Any one person in the project development team.  
-- **Customer:**  Can Tunca. He is one of the assistants of Dr. Üsküdarlı responsible for this project. There will be bi-weekly meetings.  
+- **Development team:** The set of people consisting of Hatice Esra Aydemir, Irem Ulutas, Mahmut Karaca, Samed Düzçay, Yasar Fatih Enes Yalcin, Mehmet Utkan Gezer, Ilkay Ramazan Pala, Murat Karaman and Orbay Altuntoprak.
+- **Team members:** Every person in the project development team. 
+- **Any team member:** Any one person in the project development team.
+- **Customer:**  Can Tunca. He is one of the assistants of Dr. Üsküdarlı responsible for this project. There will be bi-weekly meetings.
 - **Instructors:** Dr. Suzan Üsküdarlı, Arda Çelebi, Ahmet Cihat Baktır, Can Tunca, Onur Güngör. Dr. Üsküdarlı is a faculty member at the department of Computer Engineering at Boğaziçi University. Other instructors are assistants of Dr. Üsküdarlı responsible for this project. They will follow the project regularly. We will have monthly meetings to review the improvements.
 
 # The Plan
