@@ -36,13 +36,22 @@ BM Building
 - Main page of the project on github will be expanded.
 - "Surveymonkey" like sites will be inspected too catch a pattern for the implementation of the project.
 - Implementation part will be started by next week. (05.10.2017)
- 
+- 26.10.2017 will be the first milestone to present the project to the costumer.
+- Amazon will be used as cloud platform.
+
 ## Action Points
 
 | Assignment    | Assignee      | Deadline  |
 | ------------- |-------------| -----|
-| | |05.10.17 12.55 pm|
-| | |05.10.17 12.55 pm|
+|Add template structure to requirements and glossary|Orbay Esra|05.10.17 12.55 pm|
+|Update project plan with a new sustainable tool|Samed Mahmut|05.10.17 12.55 pm|
+|Update mock ups and add template mock ups|Mahmut Enes Utkan|05.10.17 12.55 pm|
+|Update Sequence diagrams|Irem|05.10.17 12.55 pm|
+|Add Use case scenarios for template|Irem|05.10.17 12.55 pm|
+|Add use cases for template|Murat|05.10.17 12.55 pm|
+|Update class diagram|Samed|05.10.17 12.55 pm|
+|Update use case diagram|Ramazan|05.10.17 12.55 pm|
+|Add test cases for template|Orbay|05.10.17 12.55 pm|
 
 
 
