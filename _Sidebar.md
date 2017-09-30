@@ -11,6 +11,13 @@ ___
 8. [Murat KARAMAN](Murat-Karaman)
 9. [Orbay Altuntoprak](#)
 
+#### Past Members
+
+* [Mücahit Mehmet Çelik](Mccelik)
+* [Gönül AYCI ](aycignl) 
+* [Egemen KAPLAN](Egemen-Kaplan)  
+* [Berkay ÖZERBAY](Berkay-Özerbay) 
+
 ### Project
 ___
 * [Requirements Analysis](Requirements-Analysis)
