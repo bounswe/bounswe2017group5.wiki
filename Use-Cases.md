@@ -94,7 +94,7 @@
 
 # **Use Case #5**:
 
-**Name**: Search a Group <br>
+**Name**: Search <br>
 
 **Actor(s)**: Registered and Unregistered User <br>
 
@@ -105,10 +105,11 @@
 **Steps**:
 * User clicks on the search button and write keyword.
 * There can be more than one options which are in different categories such as groups, users, and so on.
+* User also can see posts of different templates such as events, sales, etc.
 * User see the results.
 
 **Postconditions**:
-* System will search the groups with the criteria that user writes and show the results to the user.
+* System will search with the criteria that user writes and show the results to the user.
 
 # **Use Case #6**:
 
