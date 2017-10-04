@@ -68,7 +68,7 @@
     - **1.1.1.3.2** Users should be able to edit their profiles.
     - **1.1.1.3.3** Users should describe what information is visible to others.
   - **1.1.1.4 Contribution**
-    - **1.1.1.4.1** Users should be able to create items such as videos, pictures, events, documents etc.
+    - **1.1.1.4.1** Users should be able to create items such as videos, pictures, events, documents etc. using item templates.
       - **1.1.1.4.1.1** Creators of items should be able to set privacy options. 
     - **1.1.1.4.2** Users should be able to create interest-specific groups.
       - **1.1.1.4.2.1** Creators of groups should be able to set privacy options.
@@ -91,13 +91,13 @@
   - **1.1.2.2** Guests users shall be able to search public items and groups.
 
 #### 1.1.3 Moderator Requirements
-  - **1.1.3.1** Moderators shall be able to warn ill-behaving users in their group.
-  - **1.1.3.2** Moderators shall be able to remove (ban) ill-behaving users from their group - if the ill behavior persists.
+  - **1.1.3.1** Moderators shall be able to warn ill-behaving users in their groups.
+  - **1.1.3.2** Moderators shall be able to remove (ban) ill-behaving users from their groups - if the ill behavior persists.
   - **1.1.3.3** Creator of a group shall be the moderator of that group.
-  - **1.1.3.4** Moderators shall be able to add other moderators to their group.
-  - **1.1.3.5** Moderators shall be able to add tags to their group.
-  - **1.1.3.6** Moderators shall be able to add users to their group.
-
+  - **1.1.3.4** Moderators shall be able to add other moderators to their groups.
+  - **1.1.3.5** Moderators shall be able to add tags to their groups.
+  - **1.1.3.6** Moderators shall be able to add users to their groups.
+  - **1.1.3.7** Moderators shall be able to create and edit  <!-- ,edit and delete? --> item templates in their groups.
 
 ### 1.2 System Requirements
   - **1.2.1 User Interface**
@@ -108,6 +108,9 @@
   - **1.2.3 Content**
     - **1.2.3.1** Users shall be able to freely create an item.
     - **1.2.3.2** Users shall be able to mark the item as disturbing and inappropriate, and if it is, admins shall be able to delete the inappropriate content.
+    - **1.2.3.3** Every single group shall have 2 primitive item templates by default.
+        - **1.2.3.3.1** Every group shall have an item template where they can share content in an unstructured manner.
+        - **1.2.3.3.2** Every group shall have an item template for events.
   - **1.2.4 Recommendation**
     - **1.2.4.1** The system should give recommendations about related content and persons of interest to the user.
       - **1.2.4.1.1** These recommendations should be based on the tags.
