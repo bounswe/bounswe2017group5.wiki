@@ -30,7 +30,9 @@
 
 **Group member:** A person who is a member of a group.
 
-**Event:** Something that occurs in a certain place and in a specific time interval.
+**Template:** Group specific post structure that enables specifying certain properties of an interest item.
+
+**Event:** A template that has a certain place and a specific time interval fields.
 
 **Username:** A unique sequence of characters used to identify a user and allow access to the system.
 
@@ -84,7 +86,7 @@
     - **1.1.6.1** Users shall be able to report ill-behaving users.
   - **1.1.1.7 Search**
     - **1.1.1.7.1** Users shall be able to make a basic search.
-      - **1.1.1.7.1.1** Users shall be able to make a search by group, tag, user, event, keyword and time interval.
+      - **1.1.1.7.1.1** Users shall be able to make a search by group, tag, user, keyword and time interval.
 
 #### 1.1.2 Guest Requirements
   - **1.1.2.1** Guests users shall be able to view public items and groups.
@@ -103,14 +105,15 @@
   - **1.2.1 User Interface**
     - **1.2.1.1** The system should use some icons to demonstrate the privacy options for members who create interest-specific groups and content.
   - **1.2.2 Search** 
-    - **1.2.2.1** Users should be able to search tags, other users, groups, and events.
-    - **1.2.2.2** Guests should be able to search tags, other users, groups, and events.
+    - **1.2.2.1** Users should be able to search tags, other users and groups.
+    - **1.2.2.2** Guests should be able to search tags, other users and groups.
   - **1.2.3 Content**
     - **1.2.3.1** Users shall be able to freely create an item.
     - **1.2.3.2** Users shall be able to mark the item as disturbing and inappropriate, and if it is, admins shall be able to delete the inappropriate content.
-    - **1.2.3.3** Every single group shall have 2 primitive item templates by default.
+    - **1.2.3.3** Every single group shall have 3 primitive item templates by default.
         - **1.2.3.3.1** Every group shall have an item template where they can share content in an unstructured manner.
         - **1.2.3.3.2** Every group shall have an item template for events.
+        - **1.2.3.3.3** Every group shall have an item template for template suggestion.
   - **1.2.4 Recommendation**
     - **1.2.4.1** The system should give recommendations about related content and persons of interest to the user.
       - **1.2.4.1.1** These recommendations should be based on the tags.
