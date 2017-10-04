@@ -34,9 +34,10 @@
 * Profile page is shown.
 * User selects a group from his/her group list.
 * The  Group page is shown.
-* User clicks the box just above the share button.
-* User writes post’s content and can add other materials(video,  picture) to his/her post.
-* User click the share button.
+* User can choose a template or create a new one.
+* User creates his/her post according to the template.
+* User can add other materials(video,  picture) to his/her post.
+* User clicks the share button.
 * System takes information, share it on the group page.
 
 **Postconditions**:
