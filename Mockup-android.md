@@ -13,8 +13,12 @@
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/6.PNG]]
 # This is the extended groups list. Longer version of the one in the navigation drawer.
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/7.PNG]]
-# Group settings: Mahmut can also want to create a new group. If he wants to do this, he needs to fill in the blanks with suitable words.
-[[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/8.PNG]]
+# Group settings: Mahmut can also want to create a new group. If he wants to do this, he needs to fill in the blanks with suitable words. He can also use Manage Templates button to edit his groups Data Templates.
+[[https://user-images.githubusercontent.com/5247569/31192425-e226a480-a949-11e7-87b3-3f9e6a659092.png]]
+# Manage Templates(Page 1): This is the list of Templates that belong to Mahmut's group.
+[[https://user-images.githubusercontent.com/5247569/31192427-e2534116-a949-11e7-9f59-fd13ab170852.PNG]]
+# Manage Templates(Page 2): This is the details screen for the template named "Music Shop", which belongs to Mahmut's group.
+[[https://user-images.githubusercontent.com/5247569/31192426-e24491c0-a949-11e7-97a1-01dcf594b0c6.PNG]]
 # Profile settings: If he wants to change his profile information, he can change his username, and e-mail and then save them from this page.
 [[https://github.com/bounswe/bounswe2017group5/blob/master/images/android_sorted/9.PNG]]
 # Actually, he can also create a new group and invite people to join it.
