@@ -7,7 +7,7 @@ ___
 4. [Samed Düzçay](Samed-D%C3%BCz%C3%A7ay)
 5. [Yasar Fatih Enes YALCIN](Yaşar-Fatih-Enes-Yalçın)
 6. [Mehmet Utkan Gezer](Mehmet-Utkan-Gezer)
-7. [Ilkay Ramazan PALA](Morgazipa)  
+7. [Ilkay Ramazan PALA](Ramazan-Pala)  
 8. [Murat KARAMAN](Murat-Karaman)
 9. [Orbay Altuntoprak](#)
 
