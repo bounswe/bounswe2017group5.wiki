@@ -99,7 +99,8 @@
   - **1.1.3.4** Moderators shall be able to add other moderators to their groups.
   - **1.1.3.5** Moderators shall be able to add tags to their groups.
   - **1.1.3.6** Moderators shall be able to add users to their groups.
-  - **1.1.3.7** Moderators shall be able to create and edit  <!-- ,edit and delete? --> data templates in their groups.
+  - **1.1.3.7** Moderators shall be able to create, edit, update and delete data templates in their groups.
+    - **1.1.3.7.1** Data templates can contain only these data types: short text, long text, single choice, multiple choice, date, numeric, email.
 
 ### 1.2 System Requirements
   - **1.2.1 User Interface**
