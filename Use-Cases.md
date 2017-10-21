@@ -4,9 +4,9 @@
 
 **Actor(s)**: Unregistered users <br>
 
-**Preconditions**: Go to the website in the browser. <br>
+**Preconditions**: Go to the website in the browser or through an application on their mobile device.<br>
 
-**Description**: An unregistered user is only allowed to view some public groups in homepage. In order to use the system with every attributes such that commenting on posts, having a personal news feed, the user wants to register to the system. <br>
+**Description**: An unregistered user is only allowed to view public groups in homepage. In order to use the system with every attributes such that commenting on posts, having a personal news feed, the user wants to register to the system. <br>
 
 **Steps**:
 * User will click to register button.
@@ -100,7 +100,7 @@
 
 **Goal**: Search a topic that a user want to observe <br>
 
-**Preconditions**: Go to the website in the browser. <br>
+**Preconditions**: Use the application on their browser or their mobile device. <br>
 
 **Steps**:
 * User clicks on the search button and write keyword.
