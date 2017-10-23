@@ -4,7 +4,7 @@ The plan is divided into three parts. Each part will be developed by a chosen gr
 ### Changelog
 - **v1.0**
   - Initial release
-- **v2.0--
+- **v2.0**
   - Whole new project plan with the revised requirements
 
 ## The Gantt Chart
