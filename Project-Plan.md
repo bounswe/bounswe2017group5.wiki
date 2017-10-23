@@ -6,6 +6,10 @@ The plan is divided into three parts. Each part will be developed by a chosen gr
   - Initial release
 - **v2.0**
   - Whole new project plan with the revised requirements
+- **v2.1**
+  - Add Android tasks
+  - Shift some frontend tasks closer, because we need to implement some of them quickly
+  - Change frontend milestones
 
 ## The Gantt Chart
 
