@@ -9,6 +9,6 @@ The plan is divided into three parts. Each part will be developed by a chosen gr
 
 ## The Gantt Chart
 
-![Gantt Chart](https://user-images.githubusercontent.com/13895224/31200567-1e0d78ba-a964-11e7-94b2-28f46f0c3a67.jpg)
+[![Gantt Chart](https://user-images.githubusercontent.com/13895224/31917778-0ba776dc-b862-11e7-8c4b-99d7929687d9.jpg)](https://user-images.githubusercontent.com/13895224/31917778-0ba776dc-b862-11e7-8c4b-99d7929687d9.jpg)
 
 Old project plan: https://github.com/bounswe/bounswe2017group5/blob/master/images/projectPlan1.png
