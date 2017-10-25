@@ -9,7 +9,7 @@ ___
 6. [Mehmet Utkan Gezer](Mehmet-Utkan-Gezer)
 7. [Ilkay Ramazan PALA](Ramazan-Pala)  
 8. [Murat KARAMAN](Murat-Karaman)
-9. [Orbay Altuntoprak](#)
+9. [Orbay Altuntoprak](https://github.com/bounswe/bounswe2017group5/wiki/OrbayAltuntoprak)
 
 #### Past Members
 
