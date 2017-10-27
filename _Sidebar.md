@@ -50,4 +50,7 @@ ___
 * [Meeting 12 - 11.05.2017](Meeting-Note-12)
 * [Meeting 13 - 26.09.2017](Meeting-13---26.09.2017)
 * [Meeting 14 - 28.09.2017](Meeting-14-28.09.2017)
+* [Meeting 15 - 19.10.2017](Meeting-15-19.10.2017)
+* [Meeting 16 - 26.10.2017](Meeting-16-26.10.2017)
+* [Meeting 17 - 27.10.2017](Meeting-17-27.10.2017)
 
