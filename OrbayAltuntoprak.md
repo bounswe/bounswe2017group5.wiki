@@ -1,4 +1,5 @@
 # Orbay Altuntoprak
-Altuntoprak never set up a page for himself. So I decided to put at least a template page for him.
+Hello everyone, I'm Orbay. I love software engineering and everything about it with deep passion. That is, except for creating personal wiki pages, and maybe a few other things. On a serious note, I like learning new things, algorithms and math.
+
 ## Information
-_No information_ ._.
+You can contact me from orbay.altuntoprak [at] boun [dot] edu [dot] tr
