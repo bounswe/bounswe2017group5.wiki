@@ -35,6 +35,7 @@ ___
 * [Class Diagram](Class-Diagram)
 * [Sequence Diagrams](Sequence-Diagrams)
 * [Test Cases](Test-Cases)
+* [Android Software Design](Android-Software-Design)
 ### Meetings
 ___
 * [Meeting 1 - 10.02.2017](Meeting-1-Notes)
