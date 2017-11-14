@@ -1,7 +1,7 @@
 ## Before Meeting
 - Worked on frontend and android views.
 - Created data templates api.
-- Created [Android software design](https://github.com/bounswe/bounswe2017group5/wiki/Android-Software-Design)
+- Created [Android software design](https://github.com/bounswe/bounswe2017group5/wiki/Android-Software-Design).
 - Wiki research is done.
 ## Meeting Details
 
