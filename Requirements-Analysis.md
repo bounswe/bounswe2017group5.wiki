@@ -77,7 +77,6 @@
     - **1.1.1.4.3** Users should be able to subscribe items.
     - **1.1.1.4.4** Users should be able to comment about items.
     - **1.1.1.4.5** Users should be able to join interest-specific groups. <!-- add privacy-->
-    - **1.1.1.4.6** Users should be able to follow other users with their permission.
   - **1.1.1.5 Tagging**
     - **1.1.1.5.1** Users shall be able to tag their items.
       - **1.1.1.5.1.1** Users shall be able to use an already existing tag or can create a new tag.
