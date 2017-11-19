@@ -26,6 +26,7 @@ ___
   * [Project Plan](Project-Plan)
 * **Research Plan**
   * [API Research](Twitter-API)
+  * [Wikidata Research](Wikidata-Report)
 * **Mockups**
   * [Web](Mockup-web)
   * [Android](Mockup-android)
