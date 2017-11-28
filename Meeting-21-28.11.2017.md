@@ -28,7 +28,7 @@ BM Lounge
 
 | Assignment    | Assignee      | Deadline  |
 | ------------- |-------------| -----|
-|Pull error free codes to master branch|All teams|30.11.17 10.00 am|
+|pull error free codes to master branch|All teams|30.11.17 10.00 am|
 |be supportive to the Milestone presentation tasks|all members|30.11.17 10.00 am|
 
 
