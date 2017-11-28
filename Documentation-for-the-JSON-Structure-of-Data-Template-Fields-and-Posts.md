@@ -14,4 +14,32 @@ The JSON structure for our data template fields have been designed with the poss
 This does not necessarily mean that an end-user of our application will have that flexibility of control over
 the fields of the data templates they design,
 and we rather plan to keep this flexibility away from them to keep things simple and appealing to them.
+Verbally, we may define the JSON structure as follows:
 
+- It is an _array_ of __field__ objects, each one of them having:
+  - a _string_ called `"type"` (1),
+  - a _string_ called `"legend"`,
+  - an _array_ called `"inputs"`, which is an array of __input__ objects, each one of them having:
+    - a _string_ called `"type"` (2),
+    - optionally, a _string_ called `"label"`,
+    - optionally, a _string_ called `"side"`, to specify which side of the input itself the label is to be placed
+
+Above names are designed to hold the following information and subjected to following restrictions within their values:
+
+|  Name  |  Information  |  Restrictions  |  Examples  |
+|--------|---------------|----------------|------------|
+|  `"type"` (1)  |  Type of the whole field.  |  One of the predefined set of types we offer to our users.  |  - `"checkbox"`
+- `"multisel"`
+- `"textarea"`
+- `"text"`
+- `"date"`  |
+|  `"legend"`  |  A label for the whole field.  |  Any non-malicious string that the designer of the template might have given to it.  |  - TODO  |
+|  `"type"` (2)  |  Type of the input.  |  One of the many input types that we support. Should be given in lowercase letters.  |  - `"checkbox"`
+- `"url"`
+- `"textarea"`
+- `"select"`  |
+|  `"label"`  |  A label for the input.  |  Any non-malicious string that the designer of the template might have given to it, or `"false"` for the absence of label.  |  - `"false"`
+- TODO  |
+| 
+
+The `input` object is not yet final, and we may (have to) extend it to accommodate information for some future template fields we are yet to implement.
