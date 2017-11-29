@@ -36,6 +36,14 @@ Above names are designed to hold the following information and subjected to foll
 
 The `input` object is not yet final, and we may (have to) extend it to accommodate information for some future template fields we are yet to implement.
 
+### Example 1
+
+TODO
+
+### Example 2
+
+TODO
+
 ## JSON structure of Posts (Post Data)
 
 TODO
