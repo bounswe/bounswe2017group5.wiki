@@ -30,6 +30,9 @@ ___
 * **Mockups**
   * [Web](Mockup-web)
   * [Android](Mockup-android)
+* **Reports**
+   * [Milestone 1 Report](https://github.com/bounswe/bounswe2017group5/wiki/Milestone-1-Report)
+   * [Milestone 2 Report](https://github.com/bounswe/bounswe2017group5/wiki/Milestone-2-Report)
 * [Use Case Diagram](Use-Case-Diagram)
 * [Use Cases](Use-Cases)
 * [Use Case Scenarios](Use-Case-Scenarios)
