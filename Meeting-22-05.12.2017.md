@@ -13,6 +13,7 @@ ETA Lounge
 - Utkan Gezer
 - İrem Ulutaş
 - Orbay Altuntoprak
+- Mahmut Karaca
 
 ### Agenda
 - Criticized the work done and methods used on the second milestone.
