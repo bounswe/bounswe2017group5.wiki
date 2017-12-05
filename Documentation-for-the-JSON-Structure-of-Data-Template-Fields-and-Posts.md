@@ -30,7 +30,7 @@ Above names are designed to hold the following information and subjected to foll
 |--------|---------------|----------------|
 |  `"type"` (1)  |  Type of the whole field.  |  One of the [predefined set of types](#field-types) we offer to our users.  |
 |  `"legend"`  |  A label for the whole field.  |  Any non-malicious string that the designer of the template might have given to it.  |
-|  `"type"` (2)  |  Type of the input.  |  One of the many input types that we support. Should be given in lowercase letters.  |
+|  `"type"` (2)  |  Type of the input.  |  One of the many [input types that we support](#input-types). Should be given in lowercase letters.  |
 |  `"label"`  |  A label for the input.  |  Any non-malicious string that the designer of the template might have given to it, or the value `false` for the absence of label.  |
 |  `"side"`  |  Indicates the side on which the label of the input appears.  |  May be one `"R"` for right, `"L"` for left, or absent.  |
 
