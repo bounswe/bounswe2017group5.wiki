@@ -76,23 +76,39 @@ This type of field contains a single input of type [`"tel"`](#tel-1).
 The web frontend refers to this type of field with the friendly name "Phone Number".
 
 ## Input Types
+We have the following input types available:
 
 ### `"checkbox"`
+This type of input is capable of holding a single Boolean value.  
+The web frontend realizes this input using the `<input type="checkbox">` objects.
 
 ### `"textarea"`
+This type of input is capable of holding multi-line plain-text value.  
+The web frontend realizes this input using the `<textarea>` objects.
 
 ### `"text"`
+This type of input is capable of holding a single-line plain-text value.  
+The web frontend realizes this input using the `<input type="text">` objects.
 
 ### `"number"`
+This type of input is capable of holding a single numerical value.  
+The web frontend realizes this input using the `<input type="number">` objects. The web frontend currently only supports whole numbers.
 
 ### `"date"`
+This type of input is capable of holding a single date value.  
+The web frontend realizes this input using the `<input type="date">` objects.
 
 ### `"email"`
+This type of input is capable of holding a single e-mail address as a value.  
+The web frontend realizes this input using the `<input type="email">` objects.
 
 ### `"url"`
+This type of input is capable of holding a single URL as a value.  
+The web frontend realizes this input using the `<input type="url">` objects.
 
 ### `"tel"`
-
+This type of input is capable of holding a single telephone number as a value.  
+The web frontend realizes this input using the `<input type="tel">` objects.
 
 
 ## Examples
@@ -101,4 +117,4 @@ TODO
 
 # JSON structure of Posts (Post Data)
 
-TODO
+The current JSON structure is under maintenance.
