@@ -8,7 +8,7 @@ available starting with the [version 1.9](https://docs.djangoproject.com/en/1.9/
 One important thing to note is that this field actually stores a string of JSON,
 so make sure to stringify your objects as JSON before sending them to the Django API.
 
-## JSON structure of Data Template Fields
+# JSON structure of Data Template Fields
 
 The JSON structure for our data template fields have been designed with the possible need of extra flexibility in mind.
 This does not necessarily mean that an end-user of our application will have that flexibility of control over
@@ -28,7 +28,7 @@ Above names are designed to hold the following information and subjected to foll
 
 |  Name  |  Information  |  Restrictions  |  Examples  |
 |--------|---------------|----------------|------------|
-|  `"type"` (1)  |  Type of the whole field.  |  One of the predefined set of types we offer to our users.  |  <ul><li>`"checkbox"`<li>`"multisel"`<li>`"textarea"`<li>`"text"`<li>`"date"`</ul> |
+|  `"type"` (1)  |  Type of the whole field.  |  One of the [predefined set of types](#field-types) we offer to our users.  |  <ul><li>`"checkbox"`<li>`"multisel"`<li>`"textarea"`<li>`"text"`<li>`"date"`</ul> |
 |  `"legend"`  |  A label for the whole field.  |  Any non-malicious string that the designer of the template might have given to it.  |  <ul><li> TODO </ul>  |
 |  `"type"` (2)  |  Type of the input.  |  One of the many input types that we support. Should be given in lowercase letters.  |  <ul><li> `"checkbox"`<li>`"url"`<li> `"textarea"`<li> `"select"`  </ul> |
 |  `"label"`  |  A label for the input.  |  Any non-malicious string that the designer of the template might have given to it, or the value `false` for the absence of label.  |  <ul><li> `false`<li> TODO  </ul> |
@@ -36,14 +36,69 @@ Above names are designed to hold the following information and subjected to foll
 
 The `input` object is not yet final, and we may (have to) extend it to accommodate information for some future template fields we are yet to implement.
 
-### Example 1
+## Field Types
+We have the following field types available:
+
+### `"checkbox"`
+This type of field contains a single input of type [`"checkbox"`](#checkbox-1).  
+The web frontend refers to this type of field with the friendly name "Checkbox".
+
+### `"multisel"`
+This type of field contains multiple inputs of type [`"checkbox"`](#checkbox-1).  
+The web frontend refers to this type of field with the friendly name "Multiple Selection".
+
+### `"textarea"`
+This type of field contains a single input of type [`"textarea"`](#textarea-1).  
+The web frontend refers to this type of field with the friendly name "Text Area".
+
+### `"text"`
+This type of field contains a single input of type [`"text"`](#text-1).  
+The web frontend refers to this type of field with the friendly name "Text Line".
+
+### `"number"`
+This type of field contains a single input of type [`"number"`](#number-1).  
+The web frontend refers to this type of field with the friendly name "Number".
+
+### `"date"`
+This type of field contains a single input of type [`"date"`](#date-1).  
+The web frontend refers to this type of field with the friendly name "Date".
+
+### `"email"`
+This type of field contains a single input of type [`"email"`](#email-1).  
+The web frontend refers to this type of field with the friendly name "E-mail".
+
+### `"url"`
+This type of field contains a single input of type [`"url"`](#url-1).  
+The web frontend refers to this type of field with the friendly name "URL".
+
+### `"tel"`
+This type of field contains a single input of type [`"tel"`](#tel-1).  
+The web frontend refers to this type of field with the friendly name "Phone Number".
+
+## Input Types
+
+### `"checkbox"`
+
+### `"textarea"`
+
+### `"text"`
+
+### `"number"`
+
+### `"date"`
+
+### `"email"`
+
+### `"url"`
+
+### `"tel"`
+
+
+
+## Examples
 
 TODO
 
-### Example 2
-
-TODO
-
-## JSON structure of Posts (Post Data)
+# JSON structure of Posts (Post Data)
 
 TODO
