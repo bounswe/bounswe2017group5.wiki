@@ -28,11 +28,11 @@ Above names are designed to hold the following information and subjected to foll
 
 |  Name  |  Information  |  Restrictions  |
 |--------|---------------|----------------|
-|  `"type"` (1)  |  Type of the whole field.  |  One of the [predefined set of types](#field-types) we offer to our users.  |
-|  `"legend"`  |  A label for the whole field.  |  Any non-malicious string that the designer of the template might have given to it.  |
-|  `"type"` (2)  |  Type of the input.  |  One of the many [input types that we support](#input-types). Should be given in lowercase letters.  |
-|  `"label"`  |  A label for the input.  |  Any non-malicious string that the designer of the template might have given to it, or the value `false` for the absence of label.  |
-|  `"side"`  |  Indicates the side on which the label of the input appears.  |  May be `"R"` for right, `"L"` for left, or absent.  |
+|  `"type"` (1)  |  Type of the field  |  One of the [predefined set of types](#field-types) we offer to our users  |
+|  `"legend"`  |  Label for the field  |  Any non-malicious string that the designer of the template might have given to it  |
+|  `"type"` (2)  |  Type of the input  |  One of the many [input types that we support](#input-types). Should be given in lowercase letters  |
+|  `"label"`  |  Label for the input  |  Any non-malicious string that the designer of the template might have given to it, or the value `false` for the absence of label  |
+|  `"side"`  |  Side on which the label of the input appears  |  May be `"R"` for right, `"L"` for left, or absent  |
 
 The `input` object is not yet final, and we may (have to) extend it to accommodate information for some future template fields we are yet to implement.
 
