@@ -1,4 +1,4 @@
-> **Recent Changes:** Added the documentation for the [`select` type fields of data templates](#select), [`select` type inputs](#select-1), and the [`options` field of the input objects](#options).
+> **Recent Changes:** Added the documentation for the [`select` type fields of data templates](#select-new), [`select` type inputs](#select-new-1), and the [`options` field of the input objects](#options).
 
 We utilize the JSON data type of PostgreSQL both for storing the fields information of a designed data template,
 and for storing the user-put information into the data template fields as they share a post.
