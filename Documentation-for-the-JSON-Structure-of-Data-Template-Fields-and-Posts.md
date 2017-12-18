@@ -119,8 +119,8 @@ This type of input is capable of holding a single telephone number as a value.
 The web frontend realizes this input by using the `<input type="tel">` objects.
 
 ### `"select"` __NEW__
-This type of input is capable of holding one of the strings found within the `options` field as its value.  
-The `options` field (required) is used for keeping the allowed list of string values for the input.  
+This type of input is capable of holding one of the strings found within the [`options`](#options) as its value.  
+The [`options` field](#options) (required) is used for keeping the allowed list of string values for the input.  
 The web frontend realizes this input by using the `<select>` objects and with `<option>` objects within it.
 
 ## Examples
