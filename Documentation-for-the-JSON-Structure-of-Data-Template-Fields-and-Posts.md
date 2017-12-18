@@ -80,7 +80,7 @@ This type of field contains a single input of type [`"tel"`](#tel-1).
 The web frontend refers to this type of field with the friendly name "Phone Number".
 
 ### `"select"` __NEW__
-This type of field contains a single input of type [`"select"`](#select-1).  
+This type of field contains a single input of type [`"select"`](#select-new-1).  
 The web frontend refers to this type of field with the friendly name "Dropdown".
 
 ## Input Types
