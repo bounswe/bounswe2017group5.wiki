@@ -1,4 +1,4 @@
-Instead of making real users test features with given instructions we have designed a general scenario which can be suitable for all users. To make this test look real we have only included fully implemented features into the scenario and got feedback from users.
+Instead of making real users test features with given instructions we have designed a general scenario which can be suitable for all users. To make this test look real we have only included fully implemented features into the scenario and got feedback from users. Which means we could not add some important features like annotations into real tests unfortunately.
 
 We have created a group named Interestr (group 35) and made users write their feedback on that group with "User Feedback" template.
 
@@ -17,7 +17,7 @@ We have created a group named Interestr (group 35) and made users write their fe
 
 The aim of getting feedback from users informally is to have a road map by seeing what is important for users and which bugs or features they mention.
 
-You can see current list of feedbacks in [interestr](http://35.177.96.220/groups/35/) group after logging in to the system.
+You can see current list of feedbacks in [interestr group](http://35.177.96.220/groups/35/) (with link: http://35.177.96.220/groups/35/) after logging in to the system.
 ## Here are 5 example feedback from the page. 
 
 
