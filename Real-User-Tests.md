@@ -18,7 +18,7 @@ We have created a group named Interestr (group 35) and made users write their fe
 The aim of getting feedback from users informally is to have a road map by seeing what is important for users and which bugs or features they mention.
 
 You can see current list of feedbacks in [interestr group](http://35.177.96.220/groups/35/) (with link: http://35.177.96.220/groups/35/) after logging in to the system.
-## Here are 5 example feedback from the page. 
+## Here are 5 example feedback from the page:
 
 
 ## Feedback1:
